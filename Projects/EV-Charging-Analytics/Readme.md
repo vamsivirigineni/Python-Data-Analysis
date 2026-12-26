@@ -1,103 +1,94 @@
-⚡ EV Charging Station Analytics Project
+# ⚡ EV Charging Station Analytics
 
-📌 Project Overview
+An end-to-end Python data analysis project exploring Electric Vehicle (EV) charging session data to clean raw records, engineer useful features, uncover usage and revenue trends, and provide actionable business recommendations.
 
-This project analyzes Electric Vehicle (EV) charging session data using core Python data science libraries. The objective is to clean raw operational data, engineer meaningful features, perform statistical analysis, and uncover actionable business insights through data visualizations.
+---
 
-🛠️ Tools & Libraries Used
+## 🎯 Project Objective
+Analyze raw EV charging station session logs using Python libraries to:
+- Clean and preprocess messy real-world data (duplicates, missing values, inconsistent labels, and invalid readings).
+- Perform statistical analysis using **NumPy** and business analysis using **Pandas**.
+- Visualize operational trends, revenue performance, and charging behavior using **Matplotlib** and **Seaborn**.
+- Deliver clear business insights to help EV station operators improve reliability and revenue.
 
-Python 3 (Google Colab)
+---
 
-Pandas – Data cleaning, preprocessing, and aggregation
+## 🛠️ Tools & Libraries Used
+- **Python 3** (Google Colab)
+- **NumPy** – Numerical calculations, percentiles, normalization, and correlation
+- **Pandas** – Data cleaning, feature engineering, and aggregations
+- **Matplotlib** – Bar charts, horizontal bar charts, line charts, pie charts, and histograms
+- **Seaborn** – Count plots, box plots, bar plots, scatter plots, and correlation heatmaps
 
-NumPy – Statistical calculations, percentiles, normalization, and correlation
+---
 
-Matplotlib – Foundational charts (bar, horizontal bar, line, pie, histogram)
+## 📂 Dataset Overview
+- **Raw Dataset:** `EV_Charging_Sessions_Raw_Dataset.csv` (808 rows × 19 columns)
+- **Cleaned Dataset:** `EV_Charging_Sessions_Cleaned.csv` (784 rows × 19 columns)
 
-Seaborn – Statistical visualizations (countplot, boxplot, barplot, scatterplot, heatmap)
+### Data Cleaning Performed
+1. Removed **8 duplicate records**.
+2. Standardized inconsistent text values in `City`, `Charger_Type`, `Payment_Method`, and `Session_Status`.
+3. Cleaned unit symbols (`kWh`, `₹`) and converted text-stored numbers and dates into proper `float` and `datetime` types.
+4. Handled missing values across `Station_Name` (20), `Vehicle_Type` (9), `Payment_Method` (15), and `Temperature_C` (28).
+5. Removed **16 rows** containing invalid/impossible values (negative or >100% battery readings, negative or 999-minute durations, and extreme temperatures like -18°C or 85°C).
 
-📂 Project Structure & Deliverables
+---
 
-EV_Charging_Sessions_Raw_Dataset.csv – Original raw dataset (808 rows, 19 columns)
+## ⚙️ Feature Engineering
+Created 5 new analytical features from the cleaned data:
+- `Year`, `Month`, `Month_Name` – Extracted from `Session_Date`
+- `Start_Hour` – Extracted from `Start_Time`
+- `Battery_Increase` – Difference between end and start battery percentage
+- `Energy_Per_Minute` – Charging efficiency (`Energy_Delivered_kWh / Duration_Minutes`)
+- `Time_Of_Day` – Categorized sessions into **Morning**, **Afternoon**, **Evening**, and **Night**
 
-EV_Charging_Sessions_Cleaned.csv – Preprocessed and cleaned dataset (784 rows, 19 columns)
+---
 
-EV_Charging_Analytics.ipynb – Google Colab notebook containing all code, analysis, and visualizations
+## 📊 Key Findings
 
-README.md – Project documentation and key findings
+### Statistical Highlights (NumPy)
+- **Average Energy Delivered:** 7.13 kWh (Median: 3.16 kWh | Max: 38.19 kWh)
+- **Charging Cost Percentiles:** 25th = ₹8.19 | 50th = ₹43.89 | 75th = ₹168.30
+- **Above-Average Sessions:** 293 out of 784 sessions
+- **Energy vs. Duration Correlation:** `0.45` (moderate positive correlation)
 
-🔄 Workflow Summary
+### Business Metrics (Pandas)
+| Metric | Top Result |
+| :--- | :--- |
+| **City with Highest Demand** | Hyderabad (153 sessions) |
+| **Highest Revenue Station (Completed)** | Hitech City Hub (₹5,755.81) |
+| **Most Used Charger Type** | DC Fast (268 sessions) |
+| **Highest Avg. Energy by Vehicle** | SUV (12.62 kWh/session) |
+| **Highest Revenue Month** | February (₹9,275.51) |
+| **Most Frequent Payment Method** | Debit Card (186), followed by UPI (165) |
+| **Top Revenue Customer Segment** | Corporate (₹24,763.05) |
+| **Highest Failed Session Rate** | AC Slow (21.71% failed) |
+| **Peak Charging Hour** | 6:00 AM (42 sessions) |
 
-1. Data Cleaning & Preprocessing
+---
 
-Removed 8 duplicate records.
+## 💡 Business Recommendations
+1. **Reduce Charger Failure Rates:** Roughly **20–22%** of sessions fail across all charger types (highest on AC Slow at 21.71%). Implementing preventive maintenance and real-time fault alerts can directly recover lost revenue.
+2. **Expand Fast Charging in High-Demand Hubs:** Add more **DC Fast** chargers in top-performing cities like **Hyderabad** (especially Hitech City Hub), **Delhi**, and **Pune** to serve high-energy SUV and Sedan drivers faster.
+3. **Introduce Off-Peak & Corporate Plans:** Since **Night** (273 sessions) and **Morning** (237 sessions) are the busiest periods and **Corporate** users drive the highest revenue, offering overnight tariff discounts and corporate fleet subscriptions can boost retention.
 
-Standardized inconsistent text formatting across City, Charger_Type, Payment_Method, and Session_Status.
+---
 
-Converted text-formatted numerical columns (Energy_Delivered_kWh, Charging_Cost_INR) to float and parsed mixed date formats in Session_Date to datetime.
+## 📁 Project Structure
+```text
+├── EV_Charging_Sessions_Raw_Dataset.csv      # Original raw dataset
+├── EV_Charging_Sessions_Cleaned.csv          # Cleaned dataset ready for analysis
+├── EV_Charging_Station_Analytics.ipynb       # Google Colab notebook (code & charts)
+├── Project_Report.pdf                        # Summary report of findings & recommendations
+└── README.md                                 # Project documentation
+```
 
-Imputed missing values using business-appropriate strategies (mode for categorical columns, median for Temperature_C, and "Unknown Station" for missing station names).
+#🚀 How to Run This Project
+Clone or download this repository.
 
-Filtered out 16 invalid records containing impossible battery percentages, durations, or extreme temperatures.
+Open EV_Charging_Station_Analytics.ipynb in Google Colab or Jupyter Notebook.
 
-2. Feature Engineering
+Upload EV_Charging_Sessions_Raw_Dataset.csv to the working directory.
 
-Created five new features to deepen the analysis:
-
-Year, Month, and Month_Name from Session_Date
-
-Start_Hour from Start_Time
-
-Battery_Increase (End_Battery_Percent - Start_Battery_Percent)
-
-Energy_Per_Minute (Energy_Delivered_kWh / Duration_Minutes)
-
-Time_Of_Day (Morning, Afternoon, Evening, Night)
-
-📊 Key Findings & Insights
-
-Statistical Highlights (NumPy)
-
-Average Energy Delivered: 7.13 kWh (Median: 3.16 kWh | Max: 38.19 kWh)
-
-Charging Cost Percentiles: 25th: ₹8.19 | 50th: ₹43.89 | 75th: ₹168.30
-
-Above-Average Sessions: 293 out of 784 sessions delivered more than the average energy.
-
-Energy vs. Duration Correlation: 0.45 (moderate positive correlation).
-
-Business Metrics (Pandas)
-
-Highest Demand City: Hyderabad (153 sessions), followed by Delhi and Pune (135 each).
-
-Top-Earning Station: Hitech City Hub (₹5,755.81 from completed sessions).
-
-Most Used Charger Type: DC Fast (268 sessions).
-
-Highest Energy-Consuming Vehicle: SUV (12.62 kWh average per session).
-
-Peak Revenue Month: February (₹9,275.51 from completed sessions).
-
-Most Frequent Payment Method: Debit Card (186 sessions), followed by UPI (165).
-
-Top Revenue Customer Segment: Corporate (₹24,763.05).
-
-Highest Failure Rate: AC Slow chargers (21.71% failed sessions), with all charger types hovering around 20–22%.
-
-Peak Charging Hour: 6:00 AM (42 sessions), with Night and Morning being the busiest periods overall.
-
-💡 Business Recommendations
-
-Reduce Charger Failure Rates: Roughly 1 in 5 sessions fail across all charger types (especially AC Slow). Implementing preventive maintenance and real-time fault alerts can directly recover lost revenue.
-
-Expand Fast-Charging Capacity in High-Demand Hubs: Add more DC Fast units in Hyderabad (especially around Hitech City), Delhi, and Pune to serve high-consumption SUV and Sedan drivers more efficiently.
-
-Launch Targeted Pricing & Corporate Plans: Introduce discounted overnight charging tariffs and dedicated corporate fleet packages to maximize utilization during peak Night and Morning windows.
-
-🚀 How to Run This Project
-
-Open Google Colab.
-
-Upload the .ipynb notebook and EV_Charging_Sessions_Raw_Dataset.csv to your Colab workspace.
-
-Run all cells in sequence to reproduce the cleaned dataset, statistical outputs, and all 11 Matplotlib and Seaborn visualizations.
+Run all cells sequentially to reproduce the cleaned dataset, statistical outputs, and all 11 visualizations.
