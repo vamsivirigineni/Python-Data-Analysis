@@ -1,0 +1,809 @@
+Session_ID,Session_Date,Start_Time,City,Station_Name,Charger_Type,Connector_Type,Vehicle_Type,Battery_Capacity_kWh,Start_Battery_Percent,End_Battery_Percent,Energy_Delivered_kWh,Duration_Minutes,Rate_Per_kWh,Charging_Cost_INR,Payment_Method,Session_Status,Temperature_C,Customer_Type
+EVS0001,2026-10-30,13:00,Delhi,Connaught Place Hub,AC Slow,Type 2,Hatchback,32,39,63,0.0,142,9.5,0.0,Credit Card,Failed,23.8,Corporate
+EVS0002,2026-08-05,10:30,HYDERABAD,Hitech City Hub,DC Fast,Type 2,Sedan,48,36,74,18.2,50,17.5,318.5,Debit Card,Completed,20.6,Fleet
+EVS0003,2026-11-18,19:30,Hyderabad,Madhapur Charge Park,AC Fast,Type 2,SUV,65,13,52,25.03,183,14.0,350.42,UPI,Completed,19.1,Individual
+EVS0004,2026-04-18,21:30,Chennai,Guindy Charge Hub,AC Slow,CHAdeMO,Sedan,43,130,83,11.27,187,10.5,118.33,UPI,Completed,33.2,Individual
+EVS0005,2026-04-28,01:30,Mumbai,Andheri Station,DC Fast,CCS2,Sedan,45,67,100,13.87,37,18.5,256.59,UPI,Completed,23.3,Corporate
+EVS0006,2026-05-15,23:45,Delhi,Saket Station,AC Fast,CCS2,Sedan,48,58,100,4.9 kWh,147,13.0,63.7,Debit Card,Failed,23.5,Individual
+EVS0007,2026-11-02,14:30,Mumbai,Powai Fast Charge,AC Fast,Type 2,Hatchback,30,22,41,0.57,51,14.0,7.98,UPI,Cancelled,35.0,Corporate
+EVS0008,2026-09-14,05:00,Chennai,Guindy Charge Hub,DC Fast,CCS2,SUV,63,45,82,21.25,62,17.5,371.88,Cash,Completed,33.2,Individual
+EVS0009,2026-05-03,01:15,Chennai,Guindy Charge Hub,AC Slow,Type 2,Hatchback,32,70,81,3.18,69,10.5,33.39,UPI,Completed,36.3,Individual
+EVS0010,2026-04-13,22:30,Mumbai,Andheri Station,AC Slow,CHAdeMO,Sedan,48,29,55,3.08,276,11.5,35.42,Debit Card,Failed,29.0,Corporate
+EVS0011,2026-02-06,22:00,Pune,Hinjewadi Point,AC Slow,Type 2,Sedan,45,16,47,12.33,243,10.5,129.47,UPI,Completed,39.5,Individual
+EVS0012,2026-04-08,03:00,Mumbai,Powai Fast Charge,AC Slow,CCS2,SUV,68,35,79,2.71,467,11.5,31.16,Debit Card,Cancelled,28.6,Fleet
+EVS0013,2026-10-02,14:15,Delhi,Dwarka Charge Point,AC Slow,Type 2,Hatchback,30,59,90,9.67,166,9.5,91.86,Debit Card,Completed,29.6,Individual
+EVS0014,2026-04-20,12:00,Pune,Hinjewadi Point,DC Fast,CCS2,Hatchback,30,9,24,0.48,10,18.5,8.88,UPI,Cancelled,42.6,Fleet
+EVS0015,2026-06-10,01:00,Pune,Baner Charge Station,AC Fast,CCS2,Two-wheeler,7,27,49,0.0,13,12.0,0.0,upi,Failed,41.0,Corporate
+EVS0016,2026-10-24,19:00,Bengaluru,Electronic City Point,AC Slow,Type 2,Hatchback,32,16,64,0.0,252,10.5,0.0,Wallet,Failed,34.4,Corporate
+EVS0017,2026-08-23,10:00,Mumbai,BKC Charge Hub,AC Fast,CCS2,SUV,65,48,73,15.16,141,13.0,197.08,Cash,Completed,43.0,Individual
+EVS0018,2026-08-13,17:30,Hyderabad,Madhapur Charge Park,DC Fast,CHAdeMO,Sedan,45,24,56,15.21,36,18.5,281.38,Cash,Completed,18.2,Corporate
+EVS0019,2026-06-25,06:30,Chennai,Guindy Charge Hub,DC Fast,CCS2,Hatchback,32,41,58,0.0,13,18.5,0.0,Debit Card,Failed,40.6,Individual
+EVS0020,2026-03-24,23:45,Hyderabad,Madhapur Charge Park,DC Fast,CHAdeMO,Two-wheeler,4,13,23,0.38,5,18.5,7.03,Wallet,Completed,32.0,Individual
+EVS0021,2026-07-06,01:30,Hyderabad,Hitech City Hub,DC Fast,CHAdeMO,Sedan,43,55,100,19.17,41,19.5,373.82,Credit Card,Completed,34.7,Fleet
+EVS0022,2026-07-30,21:15,Mumbai,Andheri Station,AC Fast,Type 2,Sedan,45,28,49,9.98,76,12.0,119.76,UPI,Completed,,Individual
+EVS0023,2026-07-24,10:30,Pune,Hinjewadi Point,AC Slow,CCS2,Sedan,48,52,81,14.53,248,10.5,152.56,Debit Card,Completed,34.0,Fleet
+EVS0024,2026-06-26,23:30,Delhi,Dwarka Charge Point,DC Fast,CHAdeMO,SUV,63,22,48,1.5,31,18.5,27.75,Cash,Failed,20.9,Corporate
+EVS0025,2026-06-19,19:30,Bengaluru,Electronic City Point,AC Fast,Type 2,Hatchback,35,8,51,16.03,133,13.0,208.39,Debit Card,Completed,30.7,Corporate
+EVS0026,2026-11-12,18:30,Pune,Koregaon Park Hub,AC Fast,CHAdeMO,Two-wheeler,4,24,46,0.85,7,14.0,11.9,UPI,Completed,25.6,Individual
+EVS0027,2026-02-13,09:30,Pune,Hinjewadi Point,DC Fast,Type 2,SUV,68,64,100,24.85,69,19.5,484.58,Debit Card,Completed,23.6,Individual
+EVS0028,2026-07-16,15:45,Bengaluru,Whitefield Charge Hub,AC Slow,Type 2,Hatchback,32,68,100,0.0,201,9.5,0.0,UPI,Failed,40.3,Individual
+EVS0029,2026-09-29,17:30,Pune,Koregaon Park Hub,AC Slow,CHAdeMO,Sedan,48,14,59,5.02,376,9.5,47.69,Cash,Cancelled,28.7,Corporate
+EVS0030,2026-11-17,07:30,Pune,Koregaon Park Hub,AC Slow,Type 2,Two-wheeler,7,41,66,0.18,38,10.5,1.89,Debit Card,Failed,,Fleet
+EVS0031,2026-08-01,13:30,Chennai,Guindy Charge Hub,DC Fast,CCS2,Hatchback,32,27,51,7.35,19,18.5,135.97,Wallet,Completed,19.6,Fleet
+EVS0032,2026-10-07,19:15,PUNE,Koregaon Park Hub,DC Fast,Type 2,Hatchback,35,69,79,0.94,10,18.5,17.39,Debit Card,Cancelled,28.9,Individual
+EVS0033,2026-01-14,02:45,Pune,Hinjewadi Point,AC Fast,CCS2,Two-wheeler,4,67,85,0.19,7,12.0,2.28,Credit Card,Failed,19.3,Fleet
+EVS0034,2026-08-29,00:00,Chennai,T Nagar Station,dc fast,Type 2,Two-wheeler,4,51,85,1.27,21,11.5,14.61,UPI,Completed,37.5,Corporate
+EVS0035,2026-10-16,06:45,Hyderabad,Madhapur Charge Park,AC Slow,CCS2,Sedan,45,10,59,20.08,379,10.5,210.84,Debit Card,Completed,22.2,Corporate
+EVS0036,2026-04-12,02:15,Delhi,Connaught Place Hub,DC Fast,CHAdeMO,Hatchback,32,47,63,0.51,13,18.5,9.44,Debit Card,Cancelled,39.3,Corporate
+EVS0037,2026-02-24,13:30,Hyderabad,Madhapur Charge Park,DC Fast,CCS2,Hatchback,32,62,100,1.16,23,18.5,21.46,Credit Card,Cancelled,28.9,Corporate
+EVS0038,2026-02-14,08:45,Mumbai,BKC Charge Hub,DC Fast,CCS2,SUV,68,67,100,23.45,55,18.5,433.82,Cash,Completed,33.3,Fleet
+EVS0039,2026-05-22,17:00,Chennai,Guindy Charge Hub,AC Slow,Type 2,Two-wheeler,4,31,72,0.38,27,10.5,3.99,UPI,Failed,24.0,Fleet
+EVS0040,2026-05-05,09:30,Pune,Koregaon Park Hub,DC Fast,CHAdeMO,Sedan,48,70,100,3.74,34,17.5,65.45,Cash,Cancelled,26.6,Corporate
+EVS0041,2026-03-03,23:15,Mumbai,BKC Charge Hub,AC Fast,Type 2,SUV,68,42,71,18.35,174,12.0,220.2,Wallet,Completed,24.9,Corporate
+EVS0042,2026-05-21,01:00,Mumbai,Powai Fast Charge,DC Fast,CCS2,SUV,63,32,60,0.0,38,18.5,0.0,Credit Card,Failed,33.9,Fleet
+EVS0043,2026-02-03,12:45,Hyderabad,Hitech City Hub,AC Slow,CHAdeMO,SUV,68,69,100,0.0,345,9.5,0.0,UPI,Cancelled,,Corporate
+EVS0044,2026-08-15,09:45,Chennai,T Nagar Station,AC Slow,CHAdeMO,Sedan,43,61,100,1.68,353,10.5,17.64,Cash,Cancelled,19.5,Corporate
+EVS0045,2026-11-01,15:30,Hyderabad,Hitech City Hub,AC Slow,Type 2,Sedan,45,105,38,0.83,138,9.5,7.88,Debit Card,Cancelled,35.7,Corporate
+EVS0046,2026-03-14,02:00,Pune,Hinjewadi Point,AC Slow,CCS2,Sedan,45,33,70,15.03,303,10.5,157.81,Cash,Completed,36.7,Corporate
+EVS0047,2026-02-11,19:00,Chennai,T Nagar Station,AC Fast,CHAdeMO,Hatchback,35,46,100,1.81,158,13.0,23.53,Debit Card,Cancelled,33.1,Individual
+EVS0048,2026-10-27,13:45,Hyderabad,Hitech City Hub,AC Slow,CCS2,Hatchback,32,13,34,6.55,144,11.5,75.33,Debit Card,Completed,28.2,Fleet
+EVS0049,2026-08-21,02:30,Delhi,Dwarka Charge Point,AC Slow,CCS2,Sedan,45,60,100,0.0,376,11.5,0.0,UPI,Failed,42.3,Fleet
+EVS0050,2026-04-15,08:15,Mumbai,Andheri Station,AC Slow,CCS2,Two-wheeler,7,14,36,1.51,999,11.5,17.36,Wallet,Completed,21.0,Corporate
+EVS0051,2026-08-25,03:15,Mumbai,Andheri Station,AC Slow,CHAdeMO,Sedan,45,9,54,19.47,441,10.5,204.44,Debit Card,Completed,30.7,Fleet
+EVS0052,2026-03-11,02:30,Pune,Koregaon Park Hub,AC Fast,CCS2,Two-wheeler,4,66,100,0.31,12,13.0,4.03,Cash,Failed,24.7,Individual
+EVS0053,2026-08-22,10:15,Chennai,Guindy Charge Hub,Ac Slow,Type 2,SUV,68,27,65,2.55,60,18.5,47.17,Cash,Failed,27.6,Fleet
+EVS0054,2026-03-06,16:30,Hyderabad,Hitech City Hub,AC Fast,CCS2,Two-wheeler,7,57,100,3.13,27,13.0,40.69,UPI,Completed,31.1,Fleet
+EVS0055,2026-02-11,10:45,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,Sedan,48,27,41,1.64,15,18.5,30.34,Wallet,Cancelled,39.8,Individual
+EVS0056,2026-08-16,05:30,Mumbai,BKC Charge Hub,AC Slow,Type 2,Sedan,45,37,52,6.53,137,9.5,62.04,Debit Card,Completed,37.9,Fleet
+EVS0057,09/11/2026,12:15,Chennai,T Nagar Station,AC Fast,CHAdeMO,Two-wheeler,4,39,82,1.66,12,13.0,21.58,Credit Card,Completed,23.8,Corporate
+EVS0058,2026-10-28,09:45,Chennai,Guindy Charge Hub,dc fast,CCS2,SUV,63,67,95,17.91,131,13.0,232.83,Wallet,Completed,39.1,Individual
+EVS0059,2026-01-12,21:45,Pune,Koregaon Park Hub,AC Fast,Type 2,Hatchback,32,56,100,13.4,139,13.0,174.2,Cash,Completed,39.6,Corporate
+EVS0060,2026-03-12,20:00,Hyderabad,Madhapur Charge Park,DC Fast,CHAdeMO,Two-wheeler,4,37,85,0.2 kWh,5,18.5,3.7,UPI,Failed,25.7,Fleet
+EVS0061,2026-10-04,11:30,Hyderabad,Hitech City Hub,DC Fast,CCS2,SUV,65,19,47,17.21,38,19.5,335.6,Wallet,Completed,42.2,Fleet
+EVS0062,2026-07-07,02:45,Delhi,Connaught Place Hub,AC Fast,CCS2,Hatchback,35,17,36,1.72,68,13.0,22.36,Cash,Cancelled,21.1,Fleet
+EVS0063,2026-11-09,07:00,Delhi,Saket Station,DC Fast,CCS2,SUV,68,55,71,1.1,22,19.5,21.45,Debit Card,Failed,34.2,Individual
+EVS0064,2026-10-04,13:15,Bengaluru,,AC Slow,CHAdeMO,Hatchback,32,71,88,4.89,89,10.5,51.34,UPI,Completed,38.8,Corporate
+EVS0065,2026-07-08,17:30,Pune,Hinjewadi Point,AC Fast,CCS2,Hatchback,32,35,73,11.78,117,13.0,153.14,Debit Card,Completed,22.7,Individual
+EVS0066,2026-02-05,17:15,Pune,,AC Slow,Type 2,Sedan,43,14,45,12.38,262,10.5,129.99,Credit Card,Completed,85.0,Individual
+EVS0067,2026-03-09,00:30,Mumbai,,AC Slow,CHAdeMO,SUV,65,24,68,26.6,432,10.5,279.3,Debit Card,Completed,18.4,Fleet
+EVS0068,2026-08-20,16:15,Hyderabad,,AC Slow,Type 2,Two-wheeler,2,16,56,0.78,14,10.5,8.19,Cash,Completed,25.5,Corporate
+EVS0069,2026-06-14,19:15,Hyderabad,Hitech City Hub,AC Slow,Type 2,Two-wheeler,7,62,100,2.4,38,11.5,27.6,Debit Card,Completed,33.6,Corporate
+EVS0070,2026-11-30,17:15,Mumbai,Andheri Station,DC Fast,CCS2,SUV,68,75,100,16.5,35,19.5,321.75,Credit Card,Completed,28.3,Fleet
+EVS0071,2026-02-16,02:00,Pune,Koregaon Park Hub,AC Fast,Type 2,Hatchback,32,62,92,0.0,99,13.0,0.0,Debit Card,Cancelled,38.3,Corporate
+EVS0072,2026-05-28,19:30,Hyderabad,Gachibowli Point,DC Fast,Type 2,SUV,63,60,92,21.26,61,19.5,414.57,Cash,Completed,30.7,Individual
+EVS0073,2026-11-15,19:00,Delhi,Saket Station,AC Fast,CHAdeMO,Sedan,43,52,97,4.61,165,13.0,59.93,Debit Card,Cancelled,18.7,Fleet
+EVS0074,2026-02-16,23:15,Delhi,Dwarka Charge Point,AC Fast,CCS2,SUV,65,8,29,14.39,105,14.0,201.46,Wallet,Completed,26.5,Fleet
+EVS0075,2026-08-15,21:45,Chennai,T Nagar Station,DC Fast,CHAdeMO,SUV,63,14,33,10.91,29,17.5,190.93,Wallet,Completed,28.4,Individual
+EVS0076,2026-01-24,07:45,Mumbai,Powai Fast Charge,AC Slow,Type 2,SUV,68,22,50,19.34,373,11.5,222.41,UPI,Completed,23.1,Individual
+EVS0077,2026-04-28,16:30,Bengaluru,Whitefield Charge Hub,AC Fast,CCS2,SUV,65,23,33,1.59,48,14.0,22.26,UPI,Cancelled,28.9,Fleet
+EVS0078,2026-11-13,14:30,Hyderabad,Hitech City Hub,AC Fast,CCS2,Two-wheeler,7,61,89,1.77,18,12.0,21.24,UPI,Completed,24.1,Corporate
+EVS0079,2026-09-29,16:15,Pune,Koregaon Park Hub,DC Fast,CCS2,Hatchback,35,47,78,10.03,21,18.5,185.55,Credit Card,Completed,23.9,Individual
+EVS0080,2026-08-18,21:30,Chennai,Guindy Charge Hub,AC Slow,CCS2,Sedan,45,17,38,2.53,190,11.5,29.09,Credit Card,Failed,29.0,Fleet
+EVS0081,2026-01-30,11:30,Pune,Hinjewadi Point,DC Fast,CHAdeMO,SUV,65,15,47,20.41,50,18.5,377.58,UPI,Completed,33.4,Corporate
+EVS0082,2026-06-25,22:00,Pune,Baner Charge Station,AC Fast,CHAdeMO,Hatchback,35,32,62,0.0,107,13.0,0.0,Credit Card,Cancelled,19.0,Corporate
+EVS0083,2026-11-20,20:30,Pune,Hinjewadi Point,AC Fast,CCS2,Sedan,45,55,83,12.06,112,13.0,156.78,UPI,Completed,31.9,Fleet
+EVS0084,2026-11-01,22:00,Chennai,T Nagar Station,AC Fast,CHAdeMO,Sedan,45,18,65,0.0,173,13.0,0.0,Wallet,Cancelled,34.1,Fleet
+EVS0085,2026-06-24,15:15,BENGALURU,Whitefield Charge Hub,DC Fast,Type 2,Hatchback,35,73,100,8.35,18,18.5,154.47,Credit Card,Completed,19.9,Individual
+EVS0086,2026-08-13,01:45,Mumbai,Andheri Station,DC Fast,CHAdeMO,Hatchback,32,24,72,0.0,32,18.5,0.0,Credit Card,Failed,42.2,Corporate
+EVS0087,2026-07-08,21:45,Chennai,T Nagar Station,DC Fast,CCS2,Two-wheeler,4,38,67,1.24,-12,19.5,24.18,Wallet,Completed,30.6,Fleet
+EVS0088,2026-09-22,03:30,Bengaluru,Whitefield Charge Hub,AC Slow,Type 2,Sedan,45,14,65,22.4,436,10.5,235.2,Debit Card,Completed,29.2,Corporate
+EVS0089,2026-05-01,12:00,Bengaluru,Indiranagar Station,AC Fast,Type 2,Hatchback,32,65,97,1.09,79,14.0,15.26,UPI,Failed,26.0,Individual
+EVS0090,2026-08-29,14:00,Delhi,Connaught Place Hub,DC Fast,Type 2,SUV,65,25,37,7.31,19,19.5,142.54,Debit Card,Completed,23.4,Individual
+EVS0091,2026-02-02,03:45,Mumbai,Powai Fast Charge,DC Fast,CHAdeMO,Two-wheeler,2,44,69,0.05,5,17.5,0.88,UPI,Failed,33.8,Corporate
+EVS0092,2026-02-13,16:30,Bengaluru,Whitefield Charge Hub,DC Fast,CHAdeMO,Sedan,45,62,72,4.51,11,18.5,83.44,upi,Completed,30.7,Corporate
+EVS0093,2026-07-02,02:30,Mumbai,BKC Charge Hub,AC Slow,CHAdeMO,Two-wheeler,7,13,63,3.35,57,10.5,35.18,UPI,Completed,37.3,Corporate
+EVS0094,2026-04-04,04:00,Chennai,Guindy Charge Hub,AC Slow,CCS2,Hatchback,32,51,100,3.59,324,11.5,41.28,UPI,Cancelled,,Individual
+EVS0095,2026-05-27,11:00,Bengaluru,Electronic City Point,AC Slow,CCS2,SUV,65,73,100,18.92,327,11.5,217.58,Debit Card,Completed,21.1,Fleet
+EVS0096,2026-02-12,23:45,Pune,Hinjewadi Point,AC Fast,CCS2,Two-wheeler,7,51,72,0.14,11,14.0,1.96,Cash,Failed,42.9,Individual
+EVS0097,2026-08-16,11:45,Mumbai,BKC Charge Hub,AC Fast,CHAdeMO,SUV,63,18,48,0.0,163,13.0,0.0,Debit Card,Cancelled,33.4,Fleet
+EVS0098,2026-11-08,21:45,Chennai,OMR Fast Charge,DC Fast,Type 2,Hatchback,30,59,92,9.73,28,18.5,180.0,UPI,Completed,23.9,Corporate
+EVS0099,2026-10-21,04:30,Chennai,T Nagar Station,AC Fast,CCS2,Two-wheeler,2,27,80,1.03,8,13.0,13.39,Debit Card,Completed,24.2,Individual
+EVS0100,2026-08-17,06:30,Hyderabad,Madhapur Charge Park,DC Fast,CCS2,Sedan,48,74,100,13.26,30,17.5,232.05,Credit Card,Completed,21.1,Individual
+EVS0101,2026-06-03,05:15,Pune,Koregaon Park Hub,AC Slow,CHAdeMO,Two-wheeler,2,48,100,0.99,19,9.5,9.4,Credit Card,Completed,21.0,Individual
+EVS0102,2026-11-10,02:00,Bengaluru,Indiranagar Station,AC Slow,CCS2,Two-wheeler,2,54,99,0.0,19,11.5,0.0,Wallet,Failed,31.1,Fleet
+EVS0103,2026-10-28,05:15,Mumbai,Andheri Station,AC Slow,CHAdeMO,,45,17,55,4.16,272,10.5,43.68,UPI,Failed,38.8,Corporate
+EVS0104,2026-04-11,20:30,Bengaluru,Whitefield Charge Hub,AC Fast,CHAdeMO,Sedan,45,49,100,21.23,210,13.0,275.99,Debit Card,Completed,33.4,Individual
+EVS0105,2026-01-15,02:00,Mumbai,Powai Fast Charge,AC fast,CHAdeMO,Sedan,45,29,81,0.0,66,18.5,0.0,Debit Card,Failed,,Corporate
+EVS0106,2026-08-21,02:00,Pune,Hinjewadi Point,DC Fast,CCS2,Hatchback,35,45,96,1.91,43,19.5,37.24,Wallet,Cancelled,30.1,Individual
+EVS0107,2026-02-24,10:15,Chennai,T Nagar Station,DC Fast,Type 2,Sedan,45,48,80,3.87,42,18.5,71.59,Debit Card,Failed,29.2,Individual
+EVS0108,2026-06-10,06:15,Hyderabad,Gachibowli Point,AC Slow,CHAdeMO,SUV,68,61,86,4.56,389,10.5,47.88,Wallet,Failed,30.5,Fleet
+EVS0109,2026-01-26,09:45,Pune,Baner Charge Station,AC Slow,CHAdeMO,Hatchback,35,72,100,10.52,207,10.5,110.46,Wallet,Completed,25.1,Individual
+EVS0110,2026-07-05,17:30,HYDERABAD,Hitech City Hub,AC Fast,CCS2,Sedan,45,54,89,0.0,108,14.0,0.0,Cash,Failed,29.3,Corporate
+EVS0111,2026-03-15,06:45,Chennai,Guindy Charge Hub,DC Fast,Type 2,Hatchback,32,20,55,10.69,27,18.5,197.76,UPI,Completed,19.0,Corporate
+EVS0112,2026-06-03,18:30,Chennai,Guindy Charge Hub,AC Fast,CHAdeMO,Two-wheeler,4,73,91,0.17,5,13.0,2.21,Cash,Failed,30.2,Corporate
+EVS0113,2026-11-02,15:30,Chennai,Guindy Charge Hub,AC Fast,CHAdeMO,Hatchback,32,50,100,14.43,130,14.0,202.02,Cash,Completed,23.7,Individual
+EVS0114,2026-08-03,04:45,Mumbai,Powai Fast Charge,AC Fast,Type 2,Sedan,48,26,79,2.36,182,12.0,28.32,Wallet,Cancelled,30.5,Corporate
+EVS0115,2026-03-30,14:30,Pune,Baner Charge Station,DC Fast,CCS2,Hatchback,32,74,97,7.3,18,19.5,142.35,Debit Card,Completed,33.3,Individual
+EVS0116,2026-10-14,23:30,Bengaluru,Indiranagar Station,AC Fast,Type 2,SUV,65,46,74,18.58,151,14.0,260.12,Cash,Completed,34.9,Fleet
+EVS0117,2026-05-12,23:45,Pune,Hinjewadi Point,AC Fast,Type 2,Sedan,45,13,41,3.38,111,12.0,40.56,Cash,Cancelled,24.8,Corporate
+EVS0118,2026-02-21,13:30,Delhi,Saket Station,AC Fast,CCS2,Sedan,43,38,63,9.57,88,13.0,124.41,UPI,Completed,35.0,Individual
+EVS0119,2026-02-15,20:15,Hyderabad,Madhapur Charge Park,DC Fast,CHAdeMO,Sedan,48,68,100,15.52,36,18.5,287.12,UPI,Completed,40.8,Individual
+EVS0120,2026-06-02,18:00,Pune,Koregaon Park Hub,AC Slow,CCS2,Hatchback,35,71,92,7.84,171,10.5,82.32,Wallet,Completed,42.7,Corporate
+EVS0121,2026-05-12,22:15,Mumbai,BKC Charge Hub,AC Fast,CHAdeMO,Sedan,48,42,64,2.75,83,13.0,35.75,Debit Card,Cancelled,37.8,Corporate
+EVS0122,2026-03-13,15:30,Delhi,Connaught Place Hub,AC Slow,Type 2,Sedan,48,62,100,17.25,350,11.5,198.38,Debit Card,Completed,27.6,Fleet
+EVS0123,2026-08-27,09:15,Chennai,T Nagar Station,AC Fast,CHAdeMO,SUV,63,41,92,30.58,222,13.0,397.54,Cash,Completed,41.1,Corporate
+EVS0124,2026-11-07,11:45,Chennai,Guindy Charge Hub,DC Fast,CHAdeMO,Hatchback,32,55,100,3.33,33,18.5,61.61,Wallet,Cancelled,36.9,Corporate
+EVS0125,2026-04-14,18:15,Bengaluru,Whitefield Charge Hub,AC Slow,CCS2,Hatchback,35,75,100,2.08,132,9.5,19.76,Cash,Failed,29.0,Corporate
+EVS0126,2026-10-16,01:45,Bengaluru,Electronic City Point,DC Fast,CCS2,Two-wheeler,2,73,100,0.06,5,19.5,1.17,UPI,Cancelled,27.9,Individual
+EVS0127,2026-08-30,01:30,Delhi,Dwarka Charge Point,AC Slow,Type 2,Hatchback,30,62,94,9.79,217,9.5,93.0,Credit Card,Completed,37.1,Corporate
+EVS0128,2026-03-02,05:45,Delhi,Saket Station,AC Fast,Type 2,SUV,68,65,99,22.08,204,13.0,287.04,Credit Card,Completed,38.9,Individual
+EVS0129,2026-01-17,21:45,Chennai,Guindy Charge Hub,AC Fast,Type 2,Two-wheeler,7,37,62,1.7,13,13.0,22.1,Credit Card,Completed,23.2,Individual
+EVS0130,2026-03-13,16:30,Mumbai,BKC Charge Hub,AC Slow,CHAdeMO,Two-wheeler,2,39,51,0.23,5,10.5,2.42,Cash,Completed,26.0,Corporate
+EVS0131,2026-10-13,18:15,Delhi,Saket Station,AC Fast,CHAdeMO,Sedan,45,26,78,23.03,186,14.0,322.42,Wallet,Completed,31.9,Individual
+EVS0132,2026-05-04,07:30,Chennai,Guindy Charge Hub,DC Fast,Type 2,Two-wheeler,4,61,97,0.13,5,19.5,2.54,Wallet,Failed,40.9,Corporate
+EVS0133,2026-02-17,17:15,Pune,Hinjewadi Point,AC Fast,CCS2,Sedan,48,39,65,11.49,116,12.0,137.88,Wallet,Completed,34.8,Corporate
+EVS0134,2026-04-19,06:00,Hyderabad,Madhapur Charge Park,AC Slow,CCS2,Sedan,45,69,92,10.91,192,10.5,114.56,Credit Card,Completed,35.4,Corporate
+EVS0135,2026-09-20,15:45,Bengaluru,Whitefield Charge Hub,AC Fast,CHAdeMO,Sedan,45,44,78,14.89,120,13.0,193.57,Wallet,Completed,37.0,Fleet
+EVS0136,2026-10-24,23:45,Bengaluru,Indiranagar Station,AC Fast,Type 2,SUV,68,13,59,8.23,235,13.0,106.99,Credit Card,Failed,,Fleet
+EVS0137,2026-03-28,04:45,Mumbai,BKC Charge Hub,AC Slow,CHAdeMO,Two-wheeler,4,40,81,1.76,33,11.5,20.24,UPI,Completed,31.1,Individual
+EVS0138,2026-07-11,01:45,Delhi,Saket Station,AC Slow,CCS2,Hatchback,35,25,75,1.62,251,10.5,17.01,UPI,Failed,18.2,Corporate
+EVS0139,2026-02-24,03:15,Pune,Hinjewadi Point,AC Slow,Type 2,Hatchback,32,44,55,3.45,73,11.5,39.68,Cash,Completed,31.2,Fleet
+EVS0140,2026-11-29,01:00,Chennai,T Nagar Station,AC Fast,CCS2,Hatchback,32,59,98,12.39,100,13.0,161.07,Wallet,Completed,31.8,Individual
+EVS0141,2026-09-28,01:15,Delhi,Connaught Place Hub,AC Slow,CHAdeMO,Sedan,43,71,100,12.58,246,10.5,132.09,Cash,Completed,29.9,Individual
+EVS0142,2026-06-03,05:15,Hyderabad,Madhapur Charge Park,DC Fast,CCS2,SUV,63,30,60,0.0,43,18.5,0.0,Cash,Cancelled,26.3,Corporate
+EVS0143,2026-07-23,10:00,Bengaluru,Electronic City Point,DC Fast,CCS2,Hatchback,32,14,30,1.24,11,17.5,21.7,Wallet,Failed,30.3,Fleet
+EVS0144,2026-02-12,08:15,Mumbai,Andheri Station,AC Fast,CHAdeMO,Two-wheeler,4,56,71,0.62,6,13.0,8.06,Credit Card,Completed,36.5,Fleet
+EVS0145,2026-04-06,13:45,Chennai,Guindy Charge Hub,AC Slow,CHAdeMO,Hatchback,30,47,85,10.85,175,10.5,113.92,Cash,Completed,28.2,Individual
+EVS0146,2026-10-20,16:15,Hyderabad,Madhapur Charge Park,AC Fast,CCS2,Hatchback,32,57,67,0.0,29,14.0,0.0,Credit Card,Failed,21.5,Fleet
+EVS0147,2026-07-04,08:15,Chennai,Guindy Charge Hub,AC Fast,CHAdeMO,Sedan,43,29,66,14.88,129,13.0,193.44,Wallet,Completed,32.8,Individual
+EVS0148,2026-08-14,10:45,Pune,Baner Charge Station,AC Slow,CHAdeMO,Sedan,45,8,43,14.91,317,11.5,171.47,Credit Card,Completed,25.5,Corporate
+EVS0149,2026-05-05,10:45,Delhi,Dwarka Charge Point,AC Slow,CCS2,Two-wheeler,4,30,65,0.38,31,10.5,3.99,Debit Card,Cancelled,20.8,Corporate
+EVS0150,2026-07-29,21:45,Bengaluru,Whitefield Charge Hub,DC Fast,CHAdeMO,Sedan,43,67,100,13.08,37,18.5,241.98,Debit Card,Completed,24.1,Corporate
+EVS0151,2026-08-03,17:00,Bengaluru,Indiranagar Station,DC Fast,CHAdeMO,Two-wheeler,7,17,55,0.72,7,19.5,14.04,Cash,Failed,32.8,Individual
+EVS0152,2026-08-09,03:00,Hyderabad,Hitech City Hub,AC Slow,CCS2,SUV,65,13,59,32.19,723,11.5,370.18,Credit Card,Completed,30.8,Corporate
+EVS0153,2026-09-05,03:30,Mumbai,Andheri Station,DC Fast,Type 2,Sedan,48,55,90,16.34,38,18.5,302.29,UPI,Completed,38.8,Corporate
+EVS0154,2026-08-20,10:00,Bengaluru,Indiranagar Station,AC Fast,Type 2,SUV,65,66,89,3.68,127,13.0,47.84,UPI,Cancelled,18.6,Fleet
+EVS0155,2026-07-27,20:15,Delhi,Connaught Place Hub,AC Slow,CHAdeMO,,45,74,95,0.0,182,10.5,0.0,,Cancelled,27.9,Corporate
+EVS0156,2026-10-23,03:15,Mumbai,Andheri Station,AC Slow,CCS2,Two-wheeler,7,57,67,0.71,12,10.5,7.46,Credit Card,Completed,29.4,Fleet
+EVS0157,2026-06-02,19:00,Delhi,Saket Station,AC Fast,Type 2,SUV,68,58,100,0.0,255,13.0,0.0,Debit Card,Failed,20.9,Fleet
+EVS0158,2026-09-07,20:15,HYDERABAD,Madhapur Charge Park,AC Slow,Type 2,SUV,65,73,100,0.0,332,10.5,0.0,Wallet,Cancelled,25.2,Individual
+EVS0159,2026-09-11,13:45,Chennai,T Nagar Station,AC Fast,CHAdeMO,Hatchback,32,9,50,2.98,122,14.0,41.72,Wallet,Failed,30.2,Individual
+EVS0160,2026-09-11,17:00,Mumbai,Powai Fast Charge,AC Slow,Type 2,Sedan,45,12,39,2.81,187,10.5,29.5,Debit Card,Cancelled,37.4,Fleet
+EVS0161,2026-08-19,08:30,Mumbai,BKC Charge Hub,AC Slow,CCS2,Two-wheeler,4,62,78,0.66,11,10.5,6.93,upi,Completed,37.4,Individual
+EVS0162,2026-10-19,11:30,Bengaluru,Electronic City Point,DC Fast,CHAdeMO,SUV,68,29,78,30.25,85,18.5,559.62,Credit Card,Completed,26.1,Corporate
+EVS0163,2026-03-09,07:15,Chennai,Guindy Charge Hub,AC Fast,CCS2,SUV,63,25,61,24.13,240,13.0,313.69,Credit Card,Completed,37.0,Corporate
+EVS0164,2026-07-08,14:45,Pune,Koregaon Park Hub,AC Fast,CHAdeMO,Sedan,45,61,95,14.85,125,12.0,178.2,UPI,Completed,39.7,Corporate
+EVS0165,15/06/2026,09:30,Hyderabad,Madhapur Charge Park,DC Fast,CHAdeMO,Two-wheeler,4,16,60,0.17,5,19.5,3.32,Credit Card,Cancelled,32.2,Fleet
+EVS0166,2026-08-14,14:00,Chennai,T Nagar Station,DC Fast,Type 2,Hatchback,30,20,70,15.55,31,19.5,303.23,Credit Card,Completed,40.1,Fleet
+EVS0167,2026-04-30,13:00,Bengaluru,Electronic City Point,AC Fast,Type 2,Hatchback,32,40,55,4.58,33,13.0,59.54,UPI,Completed,23.3,Individual
+EVS0168,2026-03-09,15:00,Bengaluru,Whitefield Charge Hub,DC Fast,CCS2,Sedan,48,9,19,1.22,14,17.5,21.35,UPI,Cancelled,36.3,Individual
+EVS0169,2026-02-05,16:00,Hyderabad,Madhapur Charge Park,AC Fast,CHAdeMO,SUV,65,25,59,22.87,210,13.0,297.31,Credit Card,Completed,29.0,Corporate
+EVS0170,2026-10-29,23:45,Bengaluru,Indiranagar Station,DC Fast,CCS2,Sedan,48,64,87,9.91,21,17.5,173.43,Debit Card,Completed,37.8,Individual
+EVS0171,2026-04-07,23:45,Chennai,T Nagar Station,DC Fast,CHAdeMO,Hatchback,32,44,98,3.83,34,18.5,70.86,UPI,Failed,37.6,Individual
+EVS0172,2026-03-09,12:45,Pune,Koregaon Park Hub,AC Fast,CHAdeMO,Hatchback,32,71,100,9.27,96,12.0,111.24,Credit Card,Completed,37.1,Individual
+EVS0173,2026-05-27,20:45,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,Hatchback,30,41,64,1.53,18,17.5,26.78,Wallet,Cancelled,20.1,Corporate
+EVS0174,2026-10-02,10:45,Mumbai,Powai Fast Charge,DC Fast,CHAdeMO,Sedan,45,18,47,11.69,34,18.5,216.26,UPI,Completed,25.8,Fleet
+EVS0175,2026-03-03,00:15,Delhi,Saket Station,AC Slow,Type 2,Hatchback,32,19,56,10.69,189,9.5,101.55,Credit Card,Completed,30.4,Fleet
+EVS0176,2026-01-16,10:45,Mumbai,Andheri Station,DC Fast,CHAdeMO,SUV,65,55,73,12.05,33,18.5,222.93,UPI,Completed,24.6,Corporate
+EVS0177,2026-02-22,18:00,Delhi,Connaught Place Hub,AC Slow,CHAdeMO,Two-wheeler,7,73,100,1.68,30,10.5,17.64,Cash,Completed,18.1,Individual
+EVS0178,2026-06-14,07:45,Bengaluru,Electronic City Point,AC Slow,CCS2,Two-wheeler,4,57,76,0.0,13,9.5,0.0,Debit Card,Cancelled,38.6,Corporate
+EVS0179,2026-06-09,10:00,Chennai,Guindy Charge Hub,AC Slow,CCS2,Hatchback,32,36,79,1.48,236,11.5,17.02,UPI,Cancelled,27.2,Fleet
+EVS0180,2026-03-19,00:45,Mumbai,BKC Charge Hub,AC Fast,Type 2,Sedan,48,55,100,0.0,221,13.0,0.0,,Failed,26.7,Corporate
+EVS0181,2026-03-14,22:30,Hyderabad,Hitech City Hub,AC Fast,Type 2,Hatchback,35,47,63,5.16,43,13.0,67.08,Credit Card,Completed,40.4,Corporate
+EVS0182,2026-10-31,18:00,Pune,Koregaon Park Hub,DC Fast,CHAdeMO,SUV,68,18,65,0.0,76,18.5,0.0,Credit Card,Cancelled,23.9,Fleet
+EVS0183,2026-03-21,03:15,Chennai,T Nagar Station,AC Fast,CCS2,SUV,65,65,92,0.0,122,13.0,0.0,Debit Card,Failed,28.2,Corporate
+EVS0184,2026-11-05,01:15,Chennai,T Nagar Station,AC Slow,Type 2,Two-wheeler,4,67,93,1.09,18,9.5,10.36,UPI,Completed,,Fleet
+EVS0185,2026-10-09,07:00,Pune,Koregaon Park Hub,DC Fast,Type 2,Hatchback,32,41,62,1.49,17,19.5,29.05,Credit Card,Failed,21.0,Individual
+EVS0186,2026-02-08,00:00,Bengaluru,Whitefield Charge Hub,AC Slow,CHAdeMO,Sedan,48,55,100,21.73,427,9.5,206.44,Wallet,Completed,38.2,Individual
+EVS0187,2026-01-16,12:45,Chennai,OMR Fast Charge,AC Slow,CCS2,Hatchback,35,14,34,0.75,159,11.5,8.62,Credit Card,Cancelled,40.7,Fleet
+EVS0188,2026-02-14,08:45,Chennai,OMR Fast Charge,AC Fast,CCS2,Sedan,43,39,90,0.0,206,14.0,0.0,Credit Card,Cancelled,34.1,Corporate
+EVS0189,2026-06-14,12:30,Bengaluru,Whitefield Charge Hub,DC Fast,Type 2,Hatchback,35,53,93,3.46,32,19.5,67.47,Debit Card,Failed,32.9,Individual
+EVS0190,2026-04-23,18:45,Chennai,T Nagar Station,AC Slow,Type 2,Two-wheeler,4,37,57,0.72,12,10.5,7.56,Credit Card,Completed,23.9,Fleet
+EVS0191,2026-06-08,05:45,Delhi,Connaught Place Hub,DC Fast,Type 2,SUV,63,53,99,7.19,81,18.5,133.02,UPI,Cancelled,23.8,Individual
+EVS0192,2026-06-15,01:00,Hyderabad,Hitech City Hub,DC Fast,CHAdeMO,Two-wheeler,2,50,99,0.9,5,18.5,16.65,Credit Card,Completed,37.4,Corporate
+EVS0193,2026-09-07,20:30,Chennai,OMR Fast Charge,AC Slow,CHAdeMO,SUV,68,-5,51,4.96,446,10.5,52.08,Cash,Cancelled,35.3,Corporate
+EVS0194,2026-10-18,01:15,Chennai,Guindy Charge Hub,AC Slow,CCS2,Sedan,48,47,100,2.39,495,10.5,25.1,Cash,Failed,23.5,Corporate
+EVS0195,2026-11-24,23:30,Hyderabad,Gachibowli Point,AC Fast,Type 2,Sedan,45,17,42,10.68,81,13.0,138.84,Debit Card,Completed,23.2,Corporate
+EVS0196,2026-07-13,11:45,Hyderabad,Hitech City Hub,AC Fast,CCS2,SUV,63,8,21,0.78,80,14.0,10.92,Cash,Cancelled,34.3,Corporate
+EVS0197,2026-06-25,05:45,Bengaluru,Whitefield Charge Hub,AC Slow,CHAdeMO,Two-wheeler,2,12,40,0.5,11,10.5,5.25,UPI,Completed,31.7,Individual
+EVS0198,19/06/2026,06:15,Chennai,T Nagar Station,DC Fast,CHAdeMO,Two-wheeler,2,63,100,0.68,5,19.5,13.26,Cash,Completed,36.1,Corporate
+EVS0199,2026-01-02,13:00,Mumbai,Andheri Station,AC Fast,CHAdeMO,SUV,65,38,54,9.26,70,14.0,129.64,Cash,Completed,30.0,Individual
+EVS0200,2026-05-16,02:45,Hyderabad,Hitech City Hub,AC fast,CCS2,Sedan,45,18,58,1.89,399,10.5,19.84,Wallet,Cancelled,27.2,Fleet
+EVS0201,2026-02-13,21:30,Hyderabad,Madhapur Charge Park,AC Fast,CCS2,Two-wheeler,7,41,65,1.76,13,12.0,21.12,Cash,Completed,23.7,Individual
+EVS0202,2026-09-15,18:15,Pune,Hinjewadi Point,DC Fast,CCS2,Two-wheeler,7,38,78,2.63,7,19.5,51.28,Credit Card,Completed,41.7,Individual
+EVS0203,2026-11-01,08:30,Bengaluru,Electronic City Point,AC Slow,Type 2,Sedan,43,62,77,6.95,117,11.5,79.92,UPI,Completed,27.7,Fleet
+EVS0204,2026-03-17,18:00,Mumbai,BKC Charge Hub,AC Fast,CHAdeMO,SUV,68,9,63,36.89 kWh,275,14.0,516.46,UPI,Completed,37.6,Corporate
+EVS0205,2026-11-13,19:45,Chennai,OMR Fast Charge,AC Fast,CCS2,SUV,68,70,100,0.0,156,12.0,0.0,Debit Card,Cancelled,35.3,Individual
+EVS0206,2026-02-20,07:15,Delhi,Dwarka Charge Point,AC Fast,CHAdeMO,SUV,65,10,41,5.26,170,13.0,68.38,Wallet,Cancelled,37.4,Fleet
+EVS0207,2026-01-29,16:15,CHENNAI,OMR Fast Charge,DC Fast,CCS2,Two-wheeler,2,32,70,0.07,5,19.5,1.37,Cash,Failed,28.1,Corporate
+EVS0208,2026-04-12,08:30,Mumbai,Andheri Station,AC Slow,CHAdeMO,Sedan,45,33,46,5.44,86,11.5,62.56,Wallet,Completed,33.9,Individual
+EVS0209,2026-06-26,05:30,Delhi,Saket Station,AC Slow,CHAdeMO,Sedan,45,70,100,13.08,257,11.5,150.42,UPI,Completed,25.1,Fleet
+EVS0210,2026-08-31,04:15,Hyderabad,Madhapur Charge Park,AC Slow,Type 2,Sedan,45,36,89,21.97,421,11.5,252.65,Credit Card,Completed,24.3,Fleet
+EVS0211,2026-07-23,18:00,Delhi,Connaught Place Hub,DC Fast,CHAdeMO,SUV,68,56,88,5.29,52,18.5,97.86,Debit Card,Failed,32.0,Corporate
+EVS0212,2026-05-14,20:30,MUMBAI,BKC Charge Hub,AC Fast,Type 2,SUV,63,69,83,8.35,76,13.0,108.55,Cash,Completed,37.1,Individual
+EVS0213,18/07/2026,23:00,Mumbai,Powai Fast Charge,AC Fast,CHAdeMO,SUV,65,11,62,3.25,258,13.0,42.25,Cash,Cancelled,38.4,Fleet
+EVS0214,2026-05-31,03:45,Delhi,Connaught Place Hub,DC Fast,CHAdeMO,Sedan,48,53,95,0.0,53,18.5,0.0,Debit Card,Failed,36.1,Corporate
+EVS0215,2026-07-10,08:30,Bengaluru,Indiranagar Station,DC Fast,Type 2,SUV,63,36,68,18.64,45,18.5,344.84,Wallet,Completed,19.3,Corporate
+EVS0216,2026-03-19,04:15,Mumbai,Andheri Station,DC Fast,CCS2,Hatchback,35,32,74,0.0,33,19.5,0.0,Cash,Cancelled,40.3,Fleet
+EVS0217,2026-01-03,14:30,Bengaluru,Whitefield Charge Hub,AC Fast,Type 2,Sedan,43,70,100,12.98,105,13.0,168.74,Cash,Completed,37.1,Fleet
+EVS0218,2026-07-11,00:30,Hyderabad,Madhapur Charge Park,AC Slow,Type 2,Two-wheeler,7,59,96,0.0,43,11.5,0.0,UPI,Failed,34.9,Corporate
+EVS0219,2026-06-02,09:45,Delhi,Saket Station,AC Slow,CHAdeMO,Sedan,45,47,65,7.29,121,10.5,76.55,Cash,Completed,31.1,Fleet
+EVS0220,2026-03-09,06:00,Delhi,Saket Station,AC Slow,CHAdeMO,SUV,68,53,75,13.66,213,11.5,157.09,Credit Card,Completed,21.1,Corporate
+EVS0221,2026-01-25,22:00,Delhi,Dwarka Charge Point,AC Slow,CCS2,Two-wheeler,4,14,62,2.07 kWh,41,9.5,19.66,Wallet,Completed,21.1,Fleet
+EVS0222,2026-11-15,19:15,Pune,Koregaon Park Hub,DC Fast,Type 2,Sedan,45,9,38,12.58,33,17.5,220.15,Cash,Completed,36.0,Individual
+EVS0223,2026-07-03,22:45,Chennai,T Nagar Station,AC Slow,Type 2,Hatchback,35,33,81,15.46,332,10.5,162.33,UPI,Completed,31.7,Individual
+EVS0224,2026-02-16,16:00,Delhi,Saket Station,AC Fast,CHAdeMO,SUV,65,8,18,0.0,65,12.0,0.0,UPI,Cancelled,40.6,Corporate
+EVS0225,2026-07-04,21:30,Bengaluru,Indiranagar Station,AC Fast,CHAdeMO,SUV,65,67,80,7.6,75,13.0,98.8,UPI,Completed,20.4,Individual
+EVS0226,2026-07-10,10:15,Hyderabad,Hitech City Hub,AC Slow,CCS2,Sedan,45,53,91,18.31,399,10.5,192.25,Wallet,Completed,42.1,Fleet
+EVS0227,2026-02-23,13:45,Pune,Baner Charge Station,DC Fast,CHAdeMO,Two-wheeler,7,29,46,1.08,5,17.5,18.9,Wallet,Completed,22.5,Fleet
+EVS0228,2026-05-14,20:30,Chennai,OMR Fast Charge,DC Fast,CHAdeMO,Hatchback,32,69,100,8.95,22,19.5,174.52,Cash,Completed,37.2,Corporate
+EVS0229,2026-09-04,11:45,Delhi,Connaught Place Hub,DC Fast,CHAdeMO,Sedan,45,74,100,11.91,29,17.5,208.43,Cash,Completed,19.4,Corporate
+EVS0230,2026-01-26,16:15,Bengaluru,Electronic City Point,DC Fast,CHAdeMO,Two-wheeler,7,29,43,1.01,5,18.5,18.68,Wallet,Completed,28.1,Individual
+EVS0231,2026-02-22,12:45,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Two-wheeler,7,19,60,2.78,28,12.0,33.36,Cash,Completed,18.0,Individual
+EVS0232,2026-10-14,19:45,Mumbai,Powai Fast Charge,DC Fast,CHAdeMO,SUV,65,66,97,1.92,54,17.5,33.6,Debit Card,Cancelled,35.9,Individual
+EVS0233,2026-02-24,01:15,Hyderabad,Gachibowli Point,DC Fast,Type 2,Sedan,43,51,83,14.39,36,18.5,266.22,Wallet,Completed,20.7,Corporate
+EVS0234,2026-08-01,01:00,Bengaluru,Indiranagar Station,AC Slow,CCS2,Hatchback,35,35,74,14.26,294,10.5,149.73,Cash,Completed,41.9,Individual
+EVS0235,2026-03-07,03:45,Pune,Baner Charge Station,AC Slow,CHAdeMO,Hatchback,35,69,100,11.24,230,10.5,118.02,Cash,Completed,40.1,Corporate
+EVS0236,2026-07-31,19:30,Pune,Baner Charge Station,AC Fast,CHAdeMO,Sedan,45,58,89,14.98,146,14.0,209.72,Debit Card,Completed,35.8,Corporate
+EVS0237,2026-09-15,17:30,Delhi,Saket Station,AC Slow,Type 2,Sedan,45,45,98,22.64,511,10.5,237.72,Debit Card,Completed,32.1,Corporate
+EVS0238,2026-01-29,06:30,Mumbai,BKC Charge Hub,DC Fast,CCS2,Two-wheeler,4,62,72,0.39,5,17.5,6.83,Debit Card,Completed,21.7,Individual
+EVS0239,02/05/2026,16:30,Delhi,Saket Station,AC Fast,CHAdeMO,Sedan,43,53,91,1.47,140,13.0,19.11,UPI,Failed,41.2,Fleet
+EVS0240,2026-10-29,17:15,Pune,Baner Charge Station,DC Fast,Type 2,SUV,63,9,35,15.08,42,19.5,294.06,Debit Card,Completed,29.2,Corporate
+EVS0241,2026-01-03,10:45,Hyderabad,Madhapur Charge Park,AC Slow,Type 2,Sedan,43,56,68,0.5,81,10.5,5.25,UPI,Failed,,Fleet
+EVS0242,2026-09-24,02:15,Mumbai,Andheri Station,AC Slow,CHAdeMO,SUV,68,53,67,9.87,190,10.5,103.63,Cash,Completed,28.1,Fleet
+EVS0243,2026-02-28,21:30,Bengaluru,Indiranagar Station,AC Slow,Type 2,SUV,65,54,82,16.81,381,11.5,193.31,Cash,Completed,41.0,Individual
+EVS0244,2026-09-21,16:45,Hyderabad,Gachibowli Point,DC Fast,Type 2,SUV,68,22,56,2.15,44,18.5,39.77,Debit Card,Failed,40.5,Individual
+EVS0245,2026-08-06,03:15,Chennai,,DC Fast,CHAdeMO,Hatchback,30,29,73,13.02,29,17.5,227.85,Wallet,Completed,,Individual
+EVS0246,2026-05-09,17:00,Delhi,Saket Station,DC Fast,Type 2,Sedan,43,66,100,13.84,29,17.5,242.2,Debit Card,Completed,28.2,Fleet
+EVS0247,2026-10-27,01:00,Delhi,Dwarka Charge Point,AC Fast,CHAdeMO,Two-wheeler,4,10,44,0.0,12,12.0,0.0,UPI,Failed,25.2,Corporate
+EVS0248,2026-03-11,23:45,Chennai,Guindy Charge Hub,DC Fast,CCS2,Hatchback,32,64,98,0.0,26,17.5,0.0,Credit Card,Failed,25.5,Corporate
+EVS0249,2026-06-06,06:30,Delhi,Connaught Place Hub,AC Fast,CCS2,Hatchback,32,23,35,3.38,29,14.0,47.32,Cash,Completed,21.6,Individual
+EVS0250,27/11/2026,17:00,Bengaluru,Indiranagar Station,DC Fast,CHAdeMO,SUV,65,22,43,1.38,39,17.5,24.15,UPI,Failed,24.3,Individual
+EVS0251,2026-04-10,10:45,Delhi,Dwarka Charge Point,DC Fast,CCS2,Two-wheeler,4,53,71,0.0,5,18.5,0.0,Cash,Failed,34.5,Corporate
+EVS0252,2026-07-04,04:30,Mumbai,Andheri Station,AC Slow,CCS2,SUV,65,62,82,1.15,242,10.5,12.07,Wallet,Cancelled,27.0,Fleet
+EVS0253,2026-05-15,23:00,Pune,Baner Charge Station,DC Fast,Type 2,Hatchback,32,18,45,9.09,26,18.5,168.16,UPI,Completed,39.2,Corporate
+EVS0254,2026-07-07,12:15,Hyderabad,Madhapur Charge Park,DC Fast,CHAdeMO,Two-wheeler,4,12,57,1.68,5,19.5,32.76,Debit Card,Completed,21.3,Corporate
+EVS0255,2026-08-17,05:15,Mumbai,Powai Fast Charge,AC Slow,CHAdeMO,Two-wheeler,4,72,82,0.41,8,10.5,4.3,Credit Card,Completed,36.4,Fleet
+EVS0256,2026-09-23,11:45,Chennai,T Nagar Station,AC Slow,CCS2,Sedan,48,37,51,6.27,98,10.5,65.83,UPI,Completed,19.0,Corporate
+EVS0257,2026-09-22,08:45,Chennai,OMR Fast Charge,AC Slow,CHAdeMO,SUV,65,30,64,22.34,440,10.5,234.57,Wallet,Completed,26.8,Fleet
+EVS0258,2026-03-22,11:00,Pune,Baner Charge Station,AC Fast,Type 2,Hatchback,32,64,84,5.93,46,13.0,77.09,Wallet,Completed,38.3,Corporate
+EVS0259,2026-03-07,18:15,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Two-wheeler,7,34,81,3.0,21,14.0,42.0,Cash,Completed,19.0,Corporate
+EVS0260,2026-02-13,06:45,Bengaluru,Electronic City Point,AC Slow,CCS2,Sedan,45,31,74,20.74,453,9.5,197.03,Wallet,Completed,22.3,Fleet
+EVS0261,2026-04-28,12:45,MUMBAI,BKC Charge Hub,AC Slow,Type 2,Sedan,45,29,82,22.62,447,11.5,260.13,UPI,Completed,23.1,Corporate
+EVS0262,2026-03-02,02:45,Delhi,Saket Station,AC Fast,Type 2,Sedan,43,30,70,4.56,182,12.0,54.72,Cash,Failed,,Individual
+EVS0263,2026-06-29,18:00,Delhi,Dwarka Charge Point,DC Fast,Type 2,Two-wheeler,7,55,67,0.09,5,19.5,1.75,Debit Card,Cancelled,29.9,Individual
+EVS0264,2026-09-24,00:45,Hyderabad,Madhapur Charge Park,AC Fast,Type 2,Two-wheeler,4,32,42,0.41,5,12.0,4.92,Debit Card,Completed,28.2,Individual
+EVS0265,2026-07-31,17:45,Bengaluru,Whitefield Charge Hub,AC Fast,CCS2,SUV,65,130,100,0.0,244,13.0,0.0,Cash,Cancelled,31.9,Fleet
+EVS0266,2026-02-21,06:45,CHENNAI,T Nagar Station,DC Fast,CHAdeMO,SUV,68,25,77,31.96,78,18.5,591.26,Cash,Completed,35.4,Corporate
+EVS0267,2026-04-24,11:00,Hyderabad,Madhapur Charge Park,AC Slow,Type 2,Two-wheeler,2,19,38,0.37,5,11.5,4.25,Wallet,Completed,41.3,Fleet
+EVS0268,2026-04-10,01:15,Mumbai,Powai Fast Charge,DC Fast,Type 2,SUV,63,30,80,3.08,68,17.5,53.9,UPI,Failed,27.0,Corporate
+EVS0269,2026-02-05,02:30,Hyderabad,Madhapur Charge Park,AC Slow,CHAdeMO,Hatchback,32,59,91,0.0,204,11.5,0.0,Cash,Failed,26.7,Fleet
+EVS0270,14/10/2026,02:30,Bengaluru,Indiranagar Station,DC Fast,Type 2,Sedan,48,59,100,17.34,42,18.5,320.79,Cash,Completed,41.9,Corporate
+EVS0271,2026-09-04,03:30,Mumbai,BKC Charge Hub,AC Fast,CCS2,Two-wheeler,7,69,94,0.0,16,14.0,0.0,Credit Card,Failed,34.9,Individual
+EVS0272,2026-02-08,17:15,Chennai,T Nagar Station,AC Fast,CCS2,SUV,63,41,66,14.76,137,14.0,206.64,Debit Card,Completed,,Corporate
+EVS0273,2026-05-08,19:30,Chennai,OMR Fast Charge,AC Slow,Type 2,Sedan,48,33,58,12.33,209,10.5,129.47,UPI,Completed,41.0,Corporate
+EVS0274,2026-09-09,05:30,Delhi,Dwarka Charge Point,AC Fast,Type 2,Hatchback,30,69,100,0.93,94,14.0,13.02,Cash,Failed,21.2,Corporate
+EVS0275,2026-06-11,22:00,Pune,Hinjewadi Point,AC Fast,CHAdeMO,Hatchback,32,58,100,1.39,143,14.0,19.46,Credit Card,Failed,27.5,Individual
+EVS0276,2026-04-18,13:30,Chennai,T Nagar Station,AC Fast,CCS2,SUV,65,41,66,1.52,126,13.0,19.76,Debit Card,Cancelled,29.3,Corporate
+EVS0277,2026-08-31,00:15,Bengaluru,Indiranagar Station,DC Fast,CCS2,Sedan,43,42,67,10.65 kWh,23,19.5,207.68,Credit Card,Completed,42.9,Corporate
+EVS0278,2026-01-31,06:30,Mumbai,Andheri Station,DC Fast,CHAdeMO,SUV,68,46,72,17.55,42,17.5,307.12,UPI,Completed,29.2,Fleet
+EVS0279,2026-10-23,18:15,Chennai,T Nagar Station,AC Fast,CCS2,SUV,65,52,63,0.0,68,13.0,0.0,Debit Card,Failed,34.8,Fleet
+EVS0280,2026-08-04,20:45,Delhi,Connaught Place Hub,AC Fast,Type 2,Hatchback,35,44,83,13.74,137,13.0,178.62,Credit Card,Completed,26.6,Fleet
+EVS0281,2026-07-31,05:15,Chennai,OMR Fast Charge,DC Fast,Type 2,SUV,65,58,85,1.86,51,18.5,34.41,Credit Card,Failed,34.6,Corporate
+EVS0282,2026-01-28,00:45,Delhi,Saket Station,DC Fast,Type 2,Hatchback,32,29,64,2.52,29,17.5,44.1,UPI,Cancelled,24.6,Individual
+EVS0283,2026-09-27,05:00,Hyderabad,Hitech City Hub,DC Fast,CHAdeMO,Two-wheeler,4,37,62,1.03,5,19.5,20.09,Debit Card,Completed,39.5,Fleet
+EVS0284,2026-09-26,20:30,Pune,Koregaon Park Hub,AC Fast,CCS2,SUV,68,25,79,3.63,333,14.0,50.82,Cash,Failed,23.7,Individual
+EVS0285,2026-06-26,09:45,Pune,Baner Charge Station,AC Fast,Type 2,SUV,68,41,60,12.15,107,12.0,145.8,Wallet,Completed,41.7,Fleet
+EVS0286,22/07/2026,07:15,Chennai,Guindy Charge Hub,AC Slow,CHAdeMO,Two-wheeler,4,37,47,0.04,7,10.5,0.42,Wallet,Failed,38.7,Individual
+EVS0287,2026-07-31,06:00,Chennai,,AC Slow,Type 2,Two-wheeler,4,74,100,0.11,18,10.5,1.16,Debit Card,Failed,20.8,Fleet
+EVS0288,2026-04-06,03:30,Mumbai,Andheri Station,AC Fast,Type 2,SUV,68,32,62,18.03,185,12.0,216.36,Wallet,Completed,36.2,Individual
+EVS0289,2026-01-17,10:00,Hyderabad,Hitech City Hub,AC Slow,Type 2,Hatchback,35,35,66,2.62,237,11.5,30.13,Debit Card,Cancelled,37.4,Individual
+EVS0290,2026-07-17,14:15,Mumbai,Powai Fast Charge,AC Fast,Type 2,Sedan,45,40,74,16.0,165,12.0,192.0,Credit Card,Completed,,Individual
+EVS0291,2026-10-09,16:00,Mumbai,Andheri Station,DC Fast,CCS2,,48,57,100,22.13,48,18.5,409.4,Debit Card,Completed,23.0,Individual
+EVS0292,2026-01-05,01:45,Delhi,Saket Station,AC Slow,CHAdeMO,Hatchback,32,63,93,0.0,167,10.5,0.0,Credit Card,Cancelled,27.3,Individual
+EVS0293,2026-03-06,15:15,Bengaluru,Indiranagar Station,Ac Slow,CHAdeMO,Two-wheeler,2,51,100,0.0,17,10.5,0.0,Debit Card,Failed,38.1,Fleet
+EVS0294,2026-05-31,17:45,Delhi,Connaught Place Hub,AC Slow,CHAdeMO,Hatchback,35,53,71,1.47,111,9.5,13.96,Credit Card,Cancelled,31.6,Fleet
+EVS0295,2026-08-21,00:45,Delhi,Saket Station,AC Fast,Type 2,SUV,65,16,59,2.55,249,13.0,33.15,UPI,Failed,33.5,Fleet
+EVS0296,2026-11-10,09:30,Mumbai,Andheri Station,AC Slow,CHAdeMO,SUV,63,57,79,13.65,286,11.5,156.97,Debit Card,Completed,20.8,Corporate
+EVS0297,2026-10-20,20:45,Delhi,Saket Station,AC Slow,CCS2,Hatchback,32,30,42,3.53 kWh,59,11.5,40.59,Cash,Completed,33.6,Corporate
+EVS0298,2026-08-28,20:00,Chennai,T Nagar Station,AC Slow,CHAdeMO,SUV,65,17,27,6.93,140,10.5,72.77,Wallet,Completed,38.6,Corporate
+EVS0299,2026-02-21,23:15,Hyderabad,Madhapur Charge Park,DC Fast,CCS2,,63,17,46,16.36,48,18.5,302.66,Credit Card,Completed,22.8,Corporate
+EVS0300,2026-03-27,05:45,Bengaluru,Electronic City Point,DC Fast,CCS2,Sedan,48,21,71,0.0 kWh,64,19.5,0.0,Credit Card,Cancelled,31.3,Corporate
+EVS0301,2026-11-08,07:15,Pune,Koregaon Park Hub,AC Fast,CHAdeMO,SUV,65,55,91,24.17,237,14.0,338.38,Debit Card,Completed,27.0,Fleet
+EVS0302,2026-01-04,09:15,Pune,Hinjewadi Point,AC Fast,CCS2,Hatchback,30,44,92,12.72,132,13.0,165.36,UPI,Completed,37.3,Corporate
+EVS0303,2026-04-30,08:30,Chennai,OMR Fast Charge,DC Fast,CHAdeMO,Sedan,43,12,51,0.0 kWh,36,18.5,0.0,Wallet,Failed,32.2,Individual
+EVS0304,2026-01-20,23:45,Delhi,Connaught Place Hub,AC Slow,Type 2,SUV,68,30,71,29.14,576,9.5,276.83,Debit Card,Completed,26.7,Fleet
+EVS0305,2026-06-17,16:15,Pune,Hinjewadi Point,AC Slow,Type 2,Sedan,43,56,69,0.0,93,9.5,0.0,Wallet,Failed,42.3,Corporate
+EVS0306,2026-09-01,18:00,Mumbai,Powai Fast Charge,DC Fast,CCS2,,32,63,91,9.29,20,18.5,171.86,Debit Card,Completed,,Corporate
+EVS0307,2026-10-15,19:15,Pune,Hinjewadi Point,DC Fast,Type 2,Sedan,45,69,100,12.83,34,19.5,250.19,Debit Card,Completed,37.4,Fleet
+EVS0308,2026-01-13,09:15,Delhi,Dwarka Charge Point,DC Fast,CHAdeMO,Hatchback,30,60,97,2.65,24,18.5,49.02,Wallet,Failed,33.6,Fleet
+EVS0309,2026-05-28,00:30,HYDERABAD,Madhapur Charge Park,AC Slow,Type 2,Sedan,45,27,42,0.0,104,9.5,0.0,Debit Card,Failed,29.3,Individual
+EVS0310,2026-07-12,18:00,Chennai,T Nagar Station,AC Slow,Type 2,Sedan,45,74,100,11.58,237,10.5,121.59,UPI,Completed,25.1,Corporate
+EVS0311,2026-02-25,00:30,Mumbai,Powai Fast Charge,AC Fast,CCS2,Hatchback,35,9,23,4.69,43,13.0,60.97,Credit Card,Completed,42.5,Corporate
+EVS0312,2026-01-21,07:30,Delhi,Dwarka Charge Point,AC Slow,CCS2,SUV,68,19,40,13.13,256,11.5,151.0,Wallet,Completed,36.6,Individual
+EVS0313,2026-07-18,00:30,Chennai,OMR Fast Charge,DC Fast,Type 2,SUV,65,46,71,17.54,49,18.5,324.49,Debit Card,Completed,40.4,Corporate
+EVS0314,2026-08-18,17:15,BENGALURU,Whitefield Charge Hub,AC Slow,CHAdeMO,Two-wheeler,4,61,86,0.1,22,11.5,1.15,Credit Card,Failed,32.5,Corporate
+EVS0315,2026-03-02,05:30,Bengaluru,Whitefield Charge Hub,AC Slow,CHAdeMO,SUV,65,63,82,3.12,221,10.5,32.76,UPI,Failed,37.1,Fleet
+EVS0316,2026-05-17,19:15,Pune,Baner Charge Station,AC Fast,Type 2,Two-wheeler,4,27,49,0.2,5,13.0,2.6,WALLET,Failed,35.2,Fleet
+EVS0317,2026-08-31,04:15,Hyderabad,Hitech City Hub,DC Fast,Type 2,Two-wheeler,4,72,100,0.11,5,18.5,2.04,UPI,Cancelled,28.2,Individual
+EVS0318,16/06/2026,14:15,Chennai,T Nagar Station,AC Fast,CCS2,Sedan,45,34,48,1.44,57,14.0,20.16,UPI,Cancelled,33.2,Fleet
+EVS0319,2026-09-23,17:45,DELHI,Saket Station,AC Fast,Type 2,Two-wheeler,2,74,90,0.31,5,12.0,3.72,Cash,Completed,27.7,Corporate
+EVS0320,2026-11-10,01:15,Hyderabad,Gachibowli Point,AC Slow,CHAdeMO,SUV,68,58,87,2.04,383,10.5,21.42,Wallet,Cancelled,20.3,Corporate
+EVS0321,2026-08-21,02:30,Hyderabad,Gachibowli Point,AC Slow,CHAdeMO,Sedan,48,60,90,13.97,261,10.5,146.69,Credit Card,Completed,36.0,Individual
+EVS0322,2026-03-29,10:15,Hyderabad,Hitech City Hub,AC Slow,Type 2,Two-wheeler,4,18,61,0.0,32,10.5,0.0,Credit Card,Cancelled,37.2,Individual
+EVS0323,2026-11-15,08:00,Pune,Koregaon Park Hub,AC Fast,CCS2,SUV,68,44,94,31.15,320,13.0,404.95,Wallet,Completed,31.6,Individual
+EVS0324,2026-05-06,17:30,Mumbai,Powai Fast Charge,AC Fast,CHAdeMO,Sedan,45,68,100,13.85 kWh,125,12.0,166.2,Cash,Completed,38.5,Individual
+EVS0325,2026-06-19,02:00,Hyderabad,Hitech City Hub,AC Slow,CCS2,Sedan,43,52,64,0.47,95,9.5,4.46,Credit Card,Failed,22.0,Fleet
+EVS0326,2026-08-07,17:00,Mumbai,Andheri Station,DC Fast,CCS2,Sedan,48,54,66,0.0,12,18.5,0.0,Credit Card,Cancelled,21.1,Fleet
+EVS0327,2026-05-28,13:30,Chennai,T Nagar Station,DC Fast,CHAdeMO,Two-wheeler,4,34,83,0.44,5,17.5,7.7,Cash,Failed,42.9,Fleet
+EVS0328,2026-01-01,03:00,Bengaluru,,DC Fast,CHAdeMO,Two-wheeler,7,71,92,1.55,5,18.5,28.68,UPI,Completed,36.4,Individual
+EVS0329,2026-05-25,08:00,Mumbai,Andheri Station,AC Fast,CCS2,Two-wheeler,2,50,82,0.63,5,13.0,8.19,Credit card,Completed,31.7,Individual
+EVS0330,2026-06-19,10:45,Hyderabad,Gachibowli Point,DC Fast,Type 2,SUV,65,58,100,27.39,77,17.5,479.32,Credit Card,Completed,30.0,Corporate
+EVS0331,2026-10-12,17:00,Pune,Hinjewadi Point,DC Fast,CHAdeMO,SUV,68,60,73,9.26,23,18.5,171.31,Debit Card,Completed,38.0,Fleet
+EVS0332,2026-11-01,03:30,Hyderabad,Madhapur Charge Park,AC Slow,CCS2,SUV,63,51,85,0.0,422,10.5,0.0,UPI,Cancelled,24.8,Individual
+EVS0333,2026-04-14,02:45,Pune,Baner Charge Station,AC Slow,Type 2,SUV,68,46,69,15.41,250,10.5,161.81,Wallet,Completed,40.6,Individual
+EVS0334,2026-03-09,06:00,Bengaluru,Indiranagar Station,dc fast,CCS2,Two-wheeler,4,49,68,0.2,7,12.0,2.4,Cash,Failed,20.9,Fleet
+EVS0335,2026-11-24,06:30,HYDERABAD,Hitech City Hub,DC Fast,Type 2,Hatchback,32,67,79,3.46,7,18.5,64.01,Debit Card,Completed,,Fleet
+EVS0336,2026-02-22,06:30,Pune,Baner Charge Station,DC Fast,CCS2,Hatchback,32,27,47,1.5,17,17.5,26.25,Debit Card,Failed,21.5,Corporate
+EVS0337,2026-03-08,00:45,Chennai,Guindy Charge Hub,DC Fast,Type 2,Sedan,45,17,46,13.08,33,18.5,₹241.98,UPI,Completed,27.6,Individual
+EVS0338,2026-08-27,18:15,Pune,Hinjewadi Point,AC Fast,CHAdeMO,Sedan,48,53,82,0.0,124,13.0,0.0,Wallet,Failed,20.4,Fleet
+EVS0339,2026-06-19,10:45,Delhi,Dwarka Charge Point,DC Fast,Type 2,Two-wheeler,7,37,61,0.0,5,18.5,0.0,UPI,Cancelled,29.9,Fleet
+EVS0340,2026-06-16,17:00,Pune,Koregaon Park Hub,AC Fast,CHAdeMO,Sedan,45,52,100,21.49,181,12.0,257.88,Wallet,Completed,28.0,Fleet
+EVS0341,2026-08-11,18:30,Bengaluru,Electronic City Point,DC Fast,CHAdeMO,Sedan,45,69,100,1.25,35,18.5,23.12,Credit Card,Failed,22.3,Corporate
+EVS0342,2026-11-03,03:45,Hyderabad,Gachibowli Point,DC Fast,CCS2,Two-wheeler,2,67,97,0.0,5,19.5,0.0,UPI,Cancelled,20.3,Individual
+EVS0343,2026-04-16,21:30,Mumbai,Andheri Station,DC Fast,CHAdeMO,Hatchback,32,27,65,0.0,31,19.5,0.0,Debit Card,Cancelled,41.0,Fleet
+EVS0344,2026-01-01,22:30,Delhi,Connaught Place Hub,AC Fast,CCS2,Hatchback,30,73,100,0.0,61,13.0,0.0,UPI,Failed,-18.0,Corporate
+EVS0345,2026-04-07,17:45,MUMBAI,Andheri Station,AC Fast,CCS2,SUV,68,59,93,0.0,207,13.0,0.0,Credit Card,Cancelled,25.2,Corporate
+EVS0346,2026-02-13,04:45,Bengaluru,Indiranagar Station,AC Slow,CHAdeMO,Hatchback,30,10,29,5.84,118,11.5,67.16,Cash,Completed,41.3,Corporate
+EVS0347,2026-05-02,22:30,Bengaluru,,AC Fast,CHAdeMO,Two-wheeler,7,57,89,0.21,18,14.0,2.94,Cash,Failed,27.2,Individual
+EVS0348,2026-09-25,19:00,Mumbai,BKC Charge Hub,AC Fast,CCS2,SUV,63,69,100,17.5,151,13.0,227.5,UPI,Completed,35.1,Corporate
+EVS0349,2026-08-04,11:30,Mumbai,Andheri Station,AC Fast,Type 2,Hatchback,32,9,49,12.43,111,14.0,174.02,UPI,Completed,35.4,Corporate
+EVS0350,2026-11-16,00:30,DELHI,Dwarka Charge Point,AC Fast,Type 2,SUV,63,68,100,18.42,170,12.0,221.04,Credit Card,Completed,30.6,Fleet
+EVS0351,2026-08-17,11:15,Chennai,T Nagar Station,AC Slow,CHAdeMO,SUV,65,40,50,6.68,-12,10.5,70.14,Credit Card,Completed,30.1,Corporate
+EVS0352,2026-08-14,23:15,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Hatchback,32,27,68,13.52,130,14.0,189.28,Debit Card,Completed,19.4,Fleet
+EVS0353,2026-05-15,04:45,Hyderabad,Hitech City Hub,AC Slow,CCS2,Sedan,48,59,99,1.81,328,10.5,19.0,Wallet,Cancelled,27.6,Fleet
+EVS0354,2026-02-20,08:45,Mumbai,Andheri Station,DC Fast,CHAdeMO,Hatchback,30,53,90,11.12,26,18.5,205.72,Credit Card,Completed,36.4,Corporate
+EVS0355,2026-07-30,03:00,Bengaluru,Electronic City Point,DC Fast,CCS2,SUV,65,48,93,25.8,73,17.5,451.5,Debit Card,Completed,23.5,Fleet
+EVS0356,2026-03-03,02:15,Chennai,T Nagar Station,AC Slow,CHAdeMO,Hatchback,30,19,32,4.16,93,10.5,43.68,Cash,Completed,38.1,Individual
+EVS0357,2026-08-07,22:30,Hyderabad,Gachibowli Point,DC Fast,Type 2,Sedan,45,45,84,17.76,47,17.5,310.8,UPI,Completed,24.9,Individual
+EVS0358,2026-11-09,12:15,Pune,Baner Charge Station,AC Fast,CCS2,SUV,63,41,67,15.0,130,12.0,180.0,UPI,Completed,21.6,Fleet
+EVS0359,2026-08-17,00:45,Bengaluru,Whitefield Charge Hub,DC Fast,CHAdeMO,Hatchback,35,41,57,4.97,12,17.5,86.97,UPI,Completed,41.3,Corporate
+EVS0360,2026-02-05,17:15,Pune,Hinjewadi Point,AC Fast,CCS2,Sedan,45,58,100,4.16,144,14.0,58.24,Wallet,Cancelled,21.0,Corporate
+EVS0361,2026-02-11,14:30,Chennai,Guindy Charge Hub,AC Fast,Type 2,SUV,68,15,65,36.7,304,12.0,440.4,Credit Card,Completed,31.9,Fleet
+EVS0362,2026-04-08,04:00,Delhi,Connaught Place Hub,AC Slow,Type 2,SUV,68,21,71,8.65,556,11.5,99.48,Cash,Cancelled,24.0,Fleet
+EVS0363,2026-07-27,03:15,Hyderabad,Madhapur Charge Park,DC Fast,CHAdeMO,SUV,68,65,76,6.64,15,17.5,116.2,Cash,Completed,29.5,Corporate
+EVS0364,2026-05-05,22:15,Mumbai,BKC Charge Hub,AC Slow,Type 2,Sedan,43,12,31,0.0,150,9.5,0.0,UPI,Failed,40.6,Individual
+EVS0365,2026-08-07,10:45,Pune,Koregaon Park Hub,DC Fast,Type 2,Sedan,43,21,38,7.16,15,18.5,132.46,Cash,Completed,31.6,Fleet
+EVS0366,2026-10-11,05:45,Bengaluru,Whitefield Charge Hub,AC Slow,CHAdeMO,Sedan,45,16,33,7.15,119,11.5,82.23,UPI,Completed,21.3,Corporate
+EVS0367,2026-08-02,22:45,Mumbai,Powai Fast Charge,AC Fast,Type 2,Sedan,43,70,85,0.57 kWh,57,13.0,7.41,Credit Card,Failed,21.6,Fleet
+EVS0368,2026-11-18,09:30,Mumbai,Andheri Station,AC Fast,Type 2,Two-wheeler,4,30,79,0.0,18,13.0,0.0,,Failed,23.9,Individual
+EVS0369,2026-03-18,21:45,Mumbai,Andheri Station,AC Slow,Type 2,SUV,65,67,100,21.7,343,10.5,227.85,Credit Card,Completed,34.8,Individual
+EVS0370,2026-10-03,05:15,Hyderabad,Hitech City Hub,DC Fast,CCS2,SUV,65,34,71,22.37,46,19.5,436.22,Cash,Completed,20.9,Individual
+EVS0371,2026-04-27,03:15,Delhi,Saket Station,AC Fast,CCS2,SUV,68,33,86,38.19,369,13.0,496.47,Credit Card,Completed,27.4,Individual
+EVS0372,2026-03-11,14:15,Hyderabad,Madhapur Charge Park,AC Fast,CCS2,Two-wheeler,2,63,82,0.35,5,14.0,4.9,Debit Card,Completed,,Individual
+EVS0373,2026-04-23,09:15,Hyderabad,Madhapur Charge Park,DC Fast,CHAdeMO,Hatchback,32,25,42,5.71,13,19.5,111.34,Credit Card,Completed,32.5,Corporate
+EVS0374,2026-05-07,07:30,Bengaluru,Indiranagar Station,AC Slow,CHAdeMO,Two-wheeler,7,35,82,0.8,56,11.5,9.2,Credit Card,Cancelled,,Corporate
+EVS0375,20/02/2026,14:45,Bengaluru,Whitefield Charge Hub,DC Fast,Type 2,Hatchback,35,13,25,0.45,11,17.5,7.88,Cash,Cancelled,36.8,Corporate
+EVS0376,2026-03-24,22:45,Delhi,Saket Station,AC Fast,CHAdeMO,Sedan,45,53,81,11.69,83,12.0,140.28,Cash,Completed,18.6,Fleet
+EVS0377,2026-07-17,22:30,Pune,Baner Charge Station,AC Slow,Type 2,Two-wheeler,4,55,100,1.75,37,9.5,16.62,Debit Card,Completed,28.6,Fleet
+EVS0378,2026-07-16,11:45,Delhi,,DC Fast,Type 2,Sedan,43,50,63,5.49,15,18.5,101.56,Debit Card,Completed,27.2,Corporate
+EVS0379,2026-04-18,23:15,Mumbai,Andheri Station,DC Fast,CCS2,Hatchback,32,25,56,2.3,24,17.5,40.25,Debit Card,Failed,30.6,Fleet
+EVS0380,2026-09-30,09:45,Chennai,Guindy Charge Hub,AC Slow,CCS2,Hatchback,32,52,90,2.97,224,9.5,28.22,UPI,Failed,22.7,Fleet
+EVS0381,2026-09-12,04:15,Hyderabad,Madhapur Charge Park,AC Slow,CHAdeMO,Two-wheeler,4,44,58,0.51,8,10.5,5.36,UPI,Completed,25.3,Corporate
+EVS0382,2026-01-12,07:30,Mumbai,Andheri Station,AC Slow,CHAdeMO,Two-wheeler,4,61,99,1.56,27,9.5,14.82,Debit Card,Completed,34.4,Fleet
+EVS0383,2026-04-27,15:30,Pune,Koregaon Park Hub,DC Fast,Type 2,Two-wheeler,7,46,92,2.92,6,18.5,54.02,Credit Card,Completed,26.8,Fleet
+EVS0384,2026-01-22,10:15,Bengaluru,Indiranagar Station,DC Fast,CCS2,Sedan,45,31,52,9.9,21,18.5,183.15,Debit Card,Completed,22.6,Corporate
+EVS0385,2026-01-13,12:45,Delhi,Connaught Place Hub,AC Slow,CCS2,SUV,65,26,59,20.8,402,10.5,218.4,Debit Card,Completed,21.9,Corporate
+EVS0386,2026-02-27,23:45,Mumbai,BKC Charge Hub,DC Fast,Type 2,SUV,65,68,96,1.96,54,18.5,36.26,Cash,Cancelled,20.9,Individual
+EVS0387,2026-05-23,06:00,Pune,Hinjewadi Point,DC Fast,CHAdeMO,Sedan,48,53,68,6.81,17,18.5,125.98,Wallet,Completed,34.9,Individual
+EVS0388,2026-07-23,04:45,Mumbai,Andheri Station,AC Fast,CCS2,Sedan,48,48,96,23.06,233,12.0,276.72,Debit Card,Completed,18.3,Fleet
+EVS0389,25/03/2026,23:45,Chennai,Guindy Charge Hub,AC Fast,CCS2,Two-wheeler,2,35,73,0.78,7,14.0,10.92,Credit Card,Completed,38.9,Corporate
+EVS0390,2026-02-15,00:45,Hyderabad,Madhapur Charge Park,AC Slow,CCS2,Sedan,45,68,100,1.55,344,9.5,14.72,Wallet,Failed,22.4,Fleet
+EVS0391,2026-10-27,09:45,Delhi,Saket Station,DC Fast,CHAdeMO,Sedan,45,31,65,14.35,29,19.5,279.82,Wallet,Completed,23.6,Individual
+EVS0392,2026-11-27,07:00,Bengaluru,Whitefield Charge Hub,AC Fast,CCS2,SUV,68,23,74,8.79,297,13.0,114.27,Wallet,Cancelled,42.9,Individual
+EVS0393,2026-07-11,16:00,Mumbai,Andheri Station,DC Fast,Type 2,SUV,68,63,89,17.78,52,19.5,346.71,Cash,Completed,19.5,Fleet
+EVS0394,2026-01-25,09:30,Pune,Baner Charge Station,DC Fast,CHAdeMO,Sedan,45,28,41,5.47,14,19.5,106.66,UPI,Completed,30.8,Corporate
+EVS0395,2026-02-19,17:30,Bengaluru,Whitefield Charge Hub,AC Slow,Type 2,Sedan,45,48,100,24.34,497,10.5,255.57,WALLET,Completed,31.0,Fleet
+EVS0396,2026-09-27,17:00,Pune,,AC Fast,CCS2,SUV,65,21,44,3.4,134,13.0,44.2,UPI,Failed,20.9,Individual
+EVS0397,2026-01-15,23:00,Hyderabad,Hitech City Hub,AC Fast,Type 2,SUV,65,54,72,12.21,93,13.0,158.73,Credit Card,Completed,35.2,Fleet
+EVS0398,2026-01-22,06:00,Bengaluru,Whitefield Charge Hub,AC Slow,CHAdeMO,Sedan,43,62,100,1.69,270,9.5,16.05,Cash,Cancelled,32.8,Fleet
+EVS0399,2026-10-28,06:15,Hyderabad,Madhapur Charge Park,AC Fast,CCS2,Hatchback,30,46,98,0.0,133,12.0,0.0,UPI,Failed,20.3,Corporate
+EVS0400,2026-02-20,18:00,Chennai,Guindy Charge Hub,DC Fast,Type 2,SUV,65,28,70,28.29,71,18.5,523.37,Credit Card,Completed,42.1,Individual
+EVS0401,2026-04-03,11:45,Mumbai,Andheri Station,AC Slow,Type 2,Hatchback,32,72,100,8.74,163,10.5,91.77,Cash,Completed,23.7,Individual
+EVS0402,2026-01-21,02:30,Chennai,T Nagar Station,AC Slow,Type 2,Two-wheeler,2,74,92,0.09,7,10.5,0.94,Wallet,Failed,25.1,Corporate
+EVS0403,2026-09-01,21:30,Delhi,Connaught Place Hub,AC Fast,Type 2,Two-wheeler,4,60,88,1.21,9,14.0,16.94,Wallet,Completed,34.8,Fleet
+EVS0404,2026-02-03,11:15,Pune,Koregaon Park Hub,DC Fast,Type 2,Hatchback,30,26,61,10.08,27,17.5,176.4,Cash,Completed,39.1,Fleet
+EVS0405,2026-09-01,21:45,Hyderabad,Gachibowli Point,AC Slow,CHAdeMO,Two-wheeler,7,43,98,0.4,83,10.5,4.2,Debit Card,Cancelled,21.7,Fleet
+EVS0406,2026-02-04,15:00,Hyderabad,Hitech City Hub,AC Slow,CCS2,SUV,68,71,95,16.41,257,10.5,172.31,Cash,Completed,35.0,Individual
+EVS0407,2026-09-16,08:30,Chennai,Guindy Charge Hub,DC Fast,CHAdeMO,Hatchback,30,74,100,0.81,18,18.5,14.99,UPI,Cancelled,41.8,Individual
+EVS0408,2026-06-05,22:15,Pune,Koregaon Park Hub,AC Slow,CCS2,Two-wheeler,7,48,82,0.58,36,9.5,5.51,Credit Card,Failed,25.8,Fleet
+EVS0409,2026-07-13,19:30,Pune,Koregaon Park Hub,AC Slow,CCS2,Two-wheeler,7,68,100,0.59,43,9.5,5.6,upi,Cancelled,18.7,Individual
+EVS0410,2026-01-29,21:15,BENGALURU,Whitefield Charge Hub,AC Fast,Type 2,SUV,63,51,85,1.93,200,13.0,25.09,Debit Card,Cancelled,32.8,Corporate
+EVS0411,2026-09-21,13:30,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Hatchback,32,29,40,0.87,29,12.0,10.44,Wallet,Cancelled,32.7,Fleet
+EVS0412,2026-06-23,05:30,Pune,Koregaon Park Hub,DC Fast,CCS2,Two-wheeler,4,20,61,0.37,5,18.5,6.84,Credit Card,Failed,30.4,Individual
+EVS0413,2026-02-17,22:00,Mumbai,Powai Fast Charge,AC Slow,CCS2,SUV,65,14,43,5.08,433,11.5,58.42,Debit Card,Failed,19.7,Corporate
+EVS0414,2026-04-13,13:45,Pune,Koregaon Park Hub,AC Fast,CHAdeMO,Sedan,45,17,68,2.4,204,13.0,31.2,Cash,Failed,29.3,Corporate
+EVS0415,2026-08-11,18:00,Bengaluru,Electronic City Point,AC Slow,Type 2,Sedan,48,35,87,6.69,465,11.5,76.94,Debit Card,Failed,,Individual
+EVS0416,2026-05-27,20:15,Bengaluru,Indiranagar Station,DC Fast,CHAdeMO,SUV,68,60,90,2.15,56,17.5,37.62,Cash,Cancelled,23.9,Individual
+EVS0417,2026-04-14,05:30,Hyderabad,Hitech City Hub,AC Slow,Type 2,Sedan,43,39,68,12.13,224,11.5,139.5,Debit Card,Completed,37.7,Fleet
+EVS0418,2026-02-02,13:30,Delhi,Saket Station,DC Fast,CHAdeMO,Sedan,43,70,81,4.21,9,17.5,73.67,UPI,Completed,27.9,Corporate
+EVS0419,2026-05-02,19:00,Bengaluru,Indiranagar Station,AC Slow,CCS2,Hatchback,30,74,100,8.16,155,10.5,85.68,upi,Completed,36.4,Corporate
+EVS0420,2026-10-29,01:45,Delhi,Saket Station,AC Slow,CCS2,Two-wheeler,4,26,42,0.59,11,10.5,6.19,UPI,Completed,25.9,Fleet
+EVS0421,2026-11-27,19:00,Pune,Baner Charge Station,DC Fast,CHAdeMO,Sedan,45,26,59,14.48,40,18.5,267.88,UPI,Completed,35.3,Corporate
+EVS0422,2026-07-21,08:30,BENGALURU,Whitefield Charge Hub,AC Fast,Type 2,Two-wheeler,4,54,100,0.0,16,13.0,0.0,Debit Card,Cancelled,23.3,Individual
+EVS0423,2026-08-05,03:15,Pune,Baner Charge Station,DC Fast,CCS2,SUV,68,12,39,1.93,48,19.5,37.63,Cash,Cancelled,19.7,Fleet
+EVS0424,2026-01-02,12:15,Mumbai,Powai Fast Charge,DC Fast,CCS2,SUV,68,11,24,8.91,23,18.5,164.84,Debit Card,Completed,32.4,Individual
+EVS0425,2026-05-25,06:00,Bengaluru,Indiranagar Station,AC Slow,CCS2,Sedan,48,48,86,1.78,308,10.5,18.69,Credit Card,Failed,27.8,Fleet
+EVS0426,2026-01-26,12:45,Mumbai,Powai Fast Charge,AC Slow,CCS2,Hatchback,30,37,52,4.84,84,10.5,50.82,Credit Card,Completed,20.2,Fleet
+EVS0427,2026-04-25,22:15,Bengaluru,Whitefield Charge Hub,DC Fast,CCS2,,30,75,100,0.0,21,19.5,0.0,upi,Cancelled,36.7,Fleet
+EVS0428,2026-01-15,09:30,Bengaluru,Whitefield Charge Hub,AC Fast,CHAdeMO,Sedan,45,44,97,21.89,184,13.0,284.57,Wallet,Completed,,Fleet
+EVS0429,2026-04-19,22:45,Mumbai,Powai Fast Charge,DC Fast,CCS2,Two-wheeler,2,9,49,0.18,5,18.5,3.33,Cash,Cancelled,24.4,Individual
+EVS0430,2026-07-15,09:45,Mumbai,Powai Fast Charge,AC Slow,CCS2,Hatchback,32,38,78,3.4,210,9.5,32.3,Credit Card,Failed,42.2,Corporate
+EVS0431,2026-02-15,10:45,Hyderabad,Hitech City Hub,DC Fast,CCS2,Sedan,45,29,71,18.49,53,18.5,342.06,UPI,Completed,25.8,Individual
+EVS0432,2026-06-11,23:45,Pune,Hinjewadi Point,AC Fast,CHAdeMO,SUV,68,44,70,0.0,156,13.0,0.0,Wallet,Cancelled,19.3,Individual
+EVS0433,2026-08-15,11:45,Hyderabad,Gachibowli Point,AC Slow,CCS2,Sedan,43,68,94,0.0,190,11.5,0.0,UPI,Cancelled,39.1,Individual
+EVS0434,2026-10-26,00:15,Hyderabad,Gachibowli Point,AC Fast,Type 2,Hatchback,32,44,65,0.0,63,13.0,0.0,Credit Card,Failed,37.2,Corporate
+EVS0435,2026-01-15,02:45,Hyderabad,Madhapur Charge Park,AC Fast,CHAdeMO,Hatchback,32,23,58,10.69,105,12.0,128.28,Wallet,Completed,29.4,Fleet
+EVS0436,2026-04-19,01:30,Mumbai,Andheri Station,DC Fast,Type 2,Hatchback,32,13,64,0.0,38,19.5,0.0,UPI,Failed,31.7,Corporate
+EVS0437,2026-03-25,12:45,Pune,Koregaon Park Hub,AC Slow,CHAdeMO,Two-wheeler,4,30,55,1.07,17,11.5,12.31,Credit Card,Completed,21.0,Fleet
+EVS0438,2026-07-18,15:30,Pune,Baner Charge Station,DC Fast,CHAdeMO,SUV,65,53,100,2.75,69,18.5,50.88,Wallet,Cancelled,,Fleet
+EVS0439,2026-11-28,21:15,Chennai,T Nagar Station,DC Fast,CHAdeMO,Sedan,48,62,77,6.39,19,18.5,118.21,Cash,Completed,20.1,Fleet
+EVS0440,2026-06-01,18:00,Pune,Baner Charge Station,AC Slow,Type 2,Two-wheeler,4,27,45,0.07,15,10.5,0.74,UPI,Failed,30.8,Corporate
+EVS0441,2026-02-28,23:45,Pune,Hinjewadi Point,AC Fast,Type 2,Hatchback,35,40,72,10.43,100,12.0,125.16,Wallet,Completed,19.1,Fleet
+EVS0442,2026-04-19,05:00,DELHI,Saket Station,AC Fast,CHAdeMO,SUV,68,65,100,24.79,255,13.0,322.27,Debit Card,Completed,39.8,Individual
+EVS0443,2026-11-05,23:45,Pune,Koregaon Park Hub,DC Fast,CHAdeMO,Hatchback,30,58,75,1.12,11,19.5,21.84,Cash,Cancelled,27.0,Corporate
+EVS0444,2026-04-07,00:15,Delhi,Dwarka Charge Point,DC Fast,CHAdeMO,Two-wheeler,4,19,37,0.65,5,18.5,12.03,Credit Card,Completed,34.2,Fleet
+EVS0445,2026-03-20,23:45,Delhi,Dwarka Charge Point,DC Fast,CCS2,Sedan,43,46,85,15.25,31,19.5,297.38,UPI,Completed,39.5,Corporate
+EVS0446,2026-10-24,19:30,Bengaluru,Whitefield Charge Hub,AC Slow,CCS2,SUV,68,14,45,4.64,419,11.5,53.36,Wallet,Cancelled,30.2,Corporate
+EVS0447,2026-11-28,13:45,Delhi,Connaught Place Hub,DC Fast,CCS2,Two-wheeler,4,15,58,1.52,5,18.5,28.12,Cash,Completed,41.5,Fleet
+EVS0448,2026-09-17,07:30,Pune,Baner Charge Station,DC Fast,CHAdeMO,Two-wheeler,2,28,56,0.57,5,19.5,11.11,Wallet,Completed,21.3,Fleet
+EVS0449,2026-02-14,21:45,Delhi,Connaught Place Hub,DC Fast,Type 2,Two-wheeler,7,54,94,2.91,7,18.5,53.84,Credit Card,Completed,21.9,Fleet
+EVS0450,2026-07-02,21:15,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Two-wheeler,4,38,61,0.91,7,12.0,10.92,UPI,Completed,38.2,Fleet
+EVS0451,2026-10-13,08:15,Pune,Baner Charge Station,AC Slow,CHAdeMO,Sedan,43,36,77,16.42,347,10.5,172.41,Cash,Completed,34.7,Corporate
+EVS0452,2026-09-17,03:15,Hyderabad,Madhapur Charge Park,AC Fast,Type 2,Two-wheeler,2,21,70,0.98,9,12.0,11.76,Credit Card,Completed,40.8,Individual
+EVS0453,2026-04-14,14:45,DELHI,Connaught Place Hub,AC Fast,Type 2,Two-wheeler,7,20,39,1.34,13,13.0,17.42,Wallet,Completed,26.5,Corporate
+EVS0454,2026-04-27,04:45,Bengaluru,Indiranagar Station,AC Slow,CCS2,SUV,65,61,94,2.16,357,10.5,₹22.68,Wallet,Failed,41.8,Corporate
+EVS0455,2026-07-25,05:45,Delhi,Connaught Place Hub,AC Fast,CCS2,Hatchback,35,26,36,3.58,26,12.0,42.96,UPI,Completed,34.5,Corporate
+EVS0456,2026-06-26,00:30,Bengaluru,Electronic City Point,DC Fast,CHAdeMO,Hatchback,32,61,96,11.84,32,18.5,219.04,Credit Card,Completed,35.5,Fleet
+EVS0457,2026-07-19,23:15,Delhi,,AC Slow,CHAdeMO,Two-wheeler,4,59,81,0.93,14,9.5,8.84,Debit Card,Completed,23.3,Corporate
+EVS0458,2026-08-05,16:00,Mumbai,Powai Fast Charge,AC Fast,Type 2,SUV,65,10,21,7.57,59,13.0,98.41,Debit Card,Completed,24.5,Corporate
+EVS0459,2026-10-25,18:15,Chennai,T Nagar Station,AC Slow,CCS2,Hatchback,30,65,94,8.65,162,9.5,82.17,Debit Card,Completed,34.7,Corporate
+EVS0460,2026-08-21,03:15,Mumbai,Powai Fast Charge,DC Fast,CCS2,Sedan,48,74,99,10.81,30,18.5,199.99,Wallet,Completed,20.0,Individual
+EVS0461,2026-05-16,18:45,Pune,Baner Charge Station,AC Slow,CCS2,Two-wheeler,4,65,79,0.05,10,11.5,0.58,Wallet,Failed,35.2,Fleet
+EVS0462,2026-03-02,22:15,Delhi,Dwarka Charge Point,AC Fast,CCS2,Sedan,45,72,90,1.98,59,14.0,27.72,UPI,Failed,36.7,Corporate
+EVS0463,2026-07-10,09:30,Chennai,T Nagar Station,AC Slow,CCS2,Two-wheeler,2,23,56,0.66,12,9.5,6.27,Wallet,Completed,,Individual
+EVS0464,2026-02-04,01:45,Bengaluru,Indiranagar Station,DC Fast,CHAdeMO,Two-wheeler,2,47,75,0.05,5,19.5,0.98,Debit Card,Failed,32.1,Fleet
+EVS0465,2026-06-16,02:45,Pune,Koregaon Park Hub,AC Fast,Type 2,Sedan,45,72,100,12.25 kWh,114,14.0,171.5,Wallet,Completed,26.5,Individual
+EVS0466,2026-11-26,17:00,Delhi,Connaught Place Hub,AC Fast,CHAdeMO,SUV,63,29,84,30.66,274,13.0,398.58,Cash,Completed,32.4,Individual
+EVS0467,2026-04-16,07:45,Mumbai,BKC Charge Hub,DC Fast,CHAdeMO,Sedan,48,72,83,4.77,14,18.5,88.24,Cash,Completed,26.0,Corporate
+EVS0468,2026-02-28,03:15,Hyderabad,Gachibowli Point,AC Fast,Type 2,Hatchback,32,63,84,6.47,54,13.0,84.11,Credit Card,Completed,24.4,Individual
+EVS0469,2026-06-02,12:00,Bengaluru,Indiranagar Station,AC Fast,Type 2,Two-wheeler,4,15,64,2.1,15,13.0,27.3,Wallet,Completed,40.3,Fleet
+EVS0470,2026-02-28,08:00,Pune,Koregaon Park Hub,dc fast,CCS2,Hatchback,32,38,86,1.53,293,11.5,17.59,Cash,Failed,28.2,Fleet
+EVS0471,2026-03-06,09:45,Hyderabad,Gachibowli Point,AC Fast,Type 2,Sedan,43,42,87,5.19,164,12.0,62.28,Cash,Failed,23.1,Individual
+EVS0472,2026-03-27,00:00,Chennai,T Nagar Station,DC Fast,CCS2,Sedan,45,62,100,1.66,46,17.5,29.05,Cash,Failed,24.3,Corporate
+EVS0473,2026-03-04,04:30,Pune,Koregaon Park Hub,AC Fast,Type 2,Sedan,45,13,33,2.31,74,12.0,27.72,Cash,Cancelled,30.6,Fleet
+EVS0474,2026-06-18,00:15,Delhi,Saket Station,AC Fast,Type 2,SUV,68,42,67,4.3,141,13.0,55.9,Cash,Cancelled,29.9,Individual
+EVS0475,2026-03-05,11:45,Delhi,Saket Station,AC Slow,CCS2,Two-wheeler,7,58,100,0.66,50,9.5,6.27,Wallet,Cancelled,22.4,Corporate
+EVS0476,2026-04-09,02:30,Hyderabad,Madhapur Charge Park,AC Slow,Type 2,Two-wheeler,4,32,70,1.34,28,9.5,12.73,Credit Card,Completed,42.5,Fleet
+EVS0477,2026-10-19,16:45,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Two-wheeler,4,8,30,0.95,7,14.0,13.3,Credit Card,Completed,,Corporate
+EVS0478,2026-04-09,21:00,Delhi,Saket Station,DC Fast,CHAdeMO,Sedan,43,24,38,5.45,15,18.5,100.83,Cash,Completed,33.4,Corporate
+EVS0479,2026-09-11,11:00,Mumbai,Powai Fast Charge,AC Fast,Type 2,Hatchback,35,14,44,1.02,81,14.0,14.28,UPI,Failed,24.9,Fleet
+EVS0480,2026-08-05,02:15,Mumbai,BKC Charge Hub,AC Fast,Type 2,SUV,63,58,80,13.12,136,12.0,157.44,Debit Card,Completed,25.8,Corporate
+EVS0481,2026-02-25,15:15,Delhi,Dwarka Charge Point,AC Slow,Type 2,Hatchback,35,63,74,3.84,82,10.5,40.32,Debit Card,Completed,,Individual
+EVS0482,2026-02-03,04:00,Hyderabad,Gachibowli Point,DC Fast,Type 2,Two-wheeler,2,65,100,0.06,5,17.5,1.05,Debit Card,Cancelled,33.3,Fleet
+EVS0483,2026-11-16,00:45,Hyderabad,Gachibowli Point,AC Slow,CCS2,Hatchback,30,45,79,2.45,168,11.5,28.18,,Failed,40.0,Corporate
+EVS0484,2026-02-04,18:15,Hyderabad,Madhapur Charge Park,AC Fast,Type 2,Hatchback,35,74,100,2.27,67,12.0,27.24,Cash,Failed,24.4,Fleet
+EVS0485,2026-09-20,20:30,Pune,Koregaon Park Hub,DC Fast,CHAdeMO,Two-wheeler,4,39,57,0.08,5,17.5,1.4,Cash,Failed,37.4,Individual
+EVS0486,2026-01-28,13:30,Pune,Hinjewadi Point,AC Fast,Type 2,SUV,65,55,65,1.6,46,13.0,20.8,Credit Card,Failed,37.6,Fleet
+EVS0487,2026-03-25,03:45,Bengaluru,Whitefield Charge Hub,DC Fast,CCS2,Two-wheeler,7,50,97,0.33,8,18.5,6.11,Credit Card,Cancelled,41.0,Corporate
+EVS0488,2026-07-24,05:00,Bengaluru,Indiranagar Station,DC Fast,Type 2,Sedan,48,35,60,0.0,32,18.5,0.0,UPI,Cancelled,26.9,Corporate
+EVS0489,2026-04-12,06:30,Hyderabad,Hitech City Hub,AC Slow,Type 2,SUV,68,32,82,33.9,534,10.5,355.95,Debit Card,Completed,36.0,Fleet
+EVS0490,2026-07-14,20:00,Mumbai,Andheri Station,AC Slow,Type 2,Sedan,45,10,31,9.91 kWh,154,9.5,94.14,Debit Card,Completed,29.4,Fleet
+EVS0491,2026-09-30,12:30,Chennai,,DC Fast,CHAdeMO,Sedan,48,16,33,7.42,20,18.5,137.27,Wallet,Completed,42.4,Individual
+EVS0492,2026-09-08,06:00,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,Sedan,45,27,57,3.14,36,18.5,58.09,Cash,Failed,19.6,Corporate
+EVS0493,2026-09-11,15:30,Pune,Baner Charge Station,DC Fast,CCS2,SUV,68,74,100,4.05,41,18.5,74.92,Cash,Cancelled,34.2,Individual
+EVS0494,2026-05-11,17:00,Bengaluru,Whitefield Charge Hub,AC Slow,Type 2,Two-wheeler,4,58,81,0.87,17,11.5,10.01,Debit Card,Completed,29.1,Fleet
+EVS0495,2026-09-12,10:30,Bengaluru,Indiranagar Station,DC Fast,Type 2,Hatchback,35,73,100,0.9,22,19.5,17.55,Credit Card,Cancelled,29.0,Fleet
+EVS0496,2026-02-20,03:00,DELHI,Dwarka Charge Point,AC Slow,Type 2,SUV,63,45,87,26.0,550,9.5,247.0,Cash,Completed,23.0,Individual
+EVS0497,05/01/2026,09:30,Delhi,Dwarka Charge Point,AC Fast,CCS2,SUV,65,43,65,1.46,152,13.0,18.98,Wallet,Failed,38.5,Corporate
+EVS0498,2026-10-10,14:45,Hyderabad,Gachibowli Point,dc fast,Type 2,Sedan,48,37,61,2.95,102,13.0,38.35,Debit Card,Failed,39.1,Fleet
+EVS0499,2026-06-06,23:00,Delhi,Dwarka Charge Point,Ac Slow,CHAdeMO,Sedan,48,65,100,14.89,134,13.0,193.57,Debit Card,Completed,26.5,Fleet
+EVS0500,2026-06-19,18:45,Pune,Koregaon Park Hub,DC Fast,Type 2,Two-wheeler,4,49,96,1.66,5,17.5,29.05,Wallet,Completed,19.6,Fleet
+EVS0501,2026-01-17,22:45,Bengaluru,Whitefield Charge Hub,AC Fast,Type 2,Hatchback,32,65,100,0.0,90,12.0,0.0,Credit Card,Failed,19.7,Fleet
+EVS0502,2026-06-17,13:45,Chennai,OMR Fast Charge,AC Slow,Type 2,Sedan,45,75,89,6.12,117,10.5,64.26,Credit Card,Completed,31.4,Fleet
+EVS0503,2026-10-28,06:45,Delhi,Dwarka Charge Point,AC Slow,Type 2,Two-wheeler,4,24,47,0.09,14,11.5,1.03,UPI,Failed,42.8,Fleet
+EVS0504,2026-11-27,14:30,Hyderabad,Madhapur Charge Park,AC Fast,CHAdeMO,Sedan,45,70,100,13.13,125,12.0,157.56,Debit Card,Completed,27.8,Individual
+EVS0505,2026-07-21,22:00,Pune,Hinjewadi Point,AC Slow,Type 2,Sedan,48,66,100,17.33,355,10.5,181.96,Debit Card,Completed,40.1,Corporate
+EVS0506,2026-02-23,16:30,Chennai,T Nagar Station,DC Fast,CCS2,Hatchback,32,71,100,10.01,29,17.5,175.17,Credit Card,Completed,24.3,Corporate
+EVS0507,2026-01-06,08:00,Hyderabad,Madhapur Charge Park,AC Fast,Type 2,Hatchback,30,67,100,0.0,93,14.0,0.0,Debit Card,Cancelled,34.8,Fleet
+EVS0508,2026-03-24,05:00,Pune,Baner Charge Station,AC Fast,Type 2,Hatchback,30,39,94,17.66,152,13.0,229.58,,Completed,25.4,Corporate
+EVS0509,2026-01-18,21:15,Delhi,Dwarka Charge Point,AC Fast,CHAdeMO,Sedan,43,9,62,21.3,176,14.0,298.2,UPI,Completed,38.9,Corporate
+EVS0510,2026-05-08,11:15,Delhi,Connaught Place Hub,DC Fast,Type 2,Hatchback,35,47,85,0.0,24,17.5,0.0,UPI,Cancelled,28.5,Individual
+EVS0511,2026-06-17,10:15,Chennai,Guindy Charge Hub,AC Slow,Type 2,Hatchback,32,20,72,0.0,239,10.5,0.0,Cash,Failed,27.9,Fleet
+EVS0512,2026-07-19,06:45,Hyderabad,Hitech City Hub,AC Slow,Type 2,Sedan,43,53,83,11.8,238,11.5,135.7,Debit Card,Completed,34.2,Fleet
+EVS0513,2026-05-09,03:30,Hyderabad,Madhapur Charge Park,AC Slow,CHAdeMO,,48,46,94,0.0,465,9.5,0.0,Wallet,Failed,34.9,Corporate
+EVS0514,2026-09-15,18:00,Bengaluru,Whitefield Charge Hub,AC Fast,Type 2,Sedan,45,69,83,5.97,49,14.0,₹83.58,,Completed,37.0,Individual
+EVS0515,2026-07-12,06:00,Chennai,OMR Fast Charge,AC Slow,CHAdeMO,Two-wheeler,4,18,31,0.47,8,11.5,5.4,Cash,Completed,42.7,Fleet
+EVS0516,2026-05-28,00:15,Delhi,Saket Station,AC Fast,CCS2,Sedan,45,48,99,5.95,209,12.0,71.4,Debit Card,Cancelled,24.1,Corporate
+EVS0517,2026-09-09,02:15,Hyderabad,Hitech City Hub,DC Fast,CHAdeMO,Sedan,45,56,99,18.27,48,19.5,356.26,Credit Card,Completed,41.5,Individual
+EVS0518,2026-05-06,13:15,Hyderabad,Madhapur Charge Park,AC Slow,Type 2,Sedan,45,72,87,6.52,115,11.5,74.98,Debit Card,Completed,25.1,Fleet
+EVS0519,2026-11-09,23:45,Delhi,Connaught Place Hub,AC Slow,CCS2,SUV,68,18,51,5.38,406,10.5,56.49,UPI,Cancelled,37.0,Fleet
+EVS0520,2026-09-04,02:30,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Sedan,45,40,74,3.72,119,14.0,52.08,Wallet,Failed,22.9,Individual
+EVS0521,2026-11-25,18:00,Hyderabad,Gachibowli Point,AC Slow,Type 2,SUV,68,59,95,26.15,477,10.5,274.57,UPI,Completed,27.6,Corporate
+EVS0522,2026-05-07,07:45,Bengaluru,Whitefield Charge Hub,AC Slow,CCS2,Two-wheeler,4,52,94,0.17,35,10.5,1.79,UPI,Cancelled,35.4,Corporate
+EVS0523,2026-11-26,22:45,Bengaluru,Indiranagar Station,AC Fast,CHAdeMO,Two-wheeler,4,40,65,1.0,7,13.0,13.0,Cash,Completed,,Individual
+EVS0524,2026-02-15,03:30,Mumbai,BKC Charge Hub,AC Slow,CCS2,Two-wheeler,4,62,88,0.27,20,11.5,3.11,Credit Card,Cancelled,41.3,Fleet
+EVS0525,2026-08-09,05:15,Delhi,Dwarka Charge Point,AC Fast,Type 2,Hatchback,32,70,80,2.88,25,14.0,40.32,Credit Card,Completed,23.0,Individual
+EVS0526,2026-05-13,13:45,Mumbai,Powai Fast Charge,AC Slow,CHAdeMO,Two-wheeler,4,31,53,0.78,16,10.5,8.19,UPI,Completed,39.7,Individual
+EVS0527,2026-02-21,00:00,Hyderabad,,AC Fast,Type 2,Hatchback,35,23,50,0.84,76,12.0,10.08,Cash,Cancelled,37.7,Individual
+EVS0528,2026-06-22,11:30,Hyderabad,Gachibowli Point,AC Slow,Type 2,Hatchback,35,74,100,0.97,203,11.5,11.15,Debit Card,Failed,34.6,Fleet
+EVS0529,2026-01-14,19:00,Mumbai,Powai Fast Charge,AC Slow,CCS2,SUV,65,20,30,6.31,130,11.5,72.56,Credit Card,Completed,27.2,Corporate
+EVS0530,2026-01-24,23:30,Delhi,Saket Station,DC Fast,CCS2,Two-wheeler,7,32,42,0.75,5,18.5,13.88,Credit Card,Completed,33.2,Fleet
+EVS0531,2026-11-07,06:15,Delhi,Saket Station,DC Fast,CHAdeMO,Hatchback,32,62,100,13.1,35,17.5,229.25,Cash,Completed,18.8,Fleet
+EVS0532,2026-02-15,03:45,Hyderabad,Madhapur Charge Park,AC Fast,Type 2,Two-wheeler,4,65,82,0.66,5,13.0,8.58,Credit Card,Completed,41.2,Fleet
+EVS0533,2026-06-20,07:00,Pune,Baner Charge Station,AC Fast,CCS2,Sedan,45,68,100,0.0,132,13.0,0.0,Credit card,Cancelled,40.8,Corporate
+EVS0534,2026-06-24,23:15,Delhi,,DC Fast,Type 2,Two-wheeler,7,37,61,1.57,5,18.5,29.05,Cash,Completed,27.2,Fleet
+EVS0535,2026-07-06,21:15,Pune,Baner Charge Station,DC Fast,CHAdeMO,Hatchback,32,15,62,14.85,44,19.5,289.57,Cash,Completed,32.8,Individual
+EVS0536,2026-11-04,09:15,Pune,Baner Charge Station,AC Slow,CHAdeMO,Two-wheeler,4,26,54,1.17,23,11.5,13.45,UPI,Completed,33.0,Fleet
+EVS0537,2026-06-20,04:15,Mumbai,Powai Fast Charge,DC Fast,Type 2,Hatchback,32,69,100,0.0,24,19.5,0.0,UPI,Cancelled,41.1,Individual
+EVS0538,2026-07-20,12:00,Pune,Baner Charge Station,DC Fast,CHAdeMO,Two-wheeler,4,28,39,0.04,5,18.5,0.74,Debit Card,Cancelled,25.1,Individual
+EVS0539,2026-08-23,20:15,Delhi,Saket Station,DC Fast,Type 2,Two-wheeler,2,24,54,0.62,5,17.5,10.85,Wallet,Completed,35.4,Fleet
+EVS0540,2026-07-12,13:15,Bengaluru,Whitefield Charge Hub,AC Slow,Type 2,Sedan,45,9,42,15.22,310,9.5,144.59,Debit Card,Completed,,Individual
+EVS0541,2026-07-23,15:30,Hyderabad,Madhapur Charge Park,AC Slow,CHAdeMO,SUV,68,27,77,34.83,546,10.5,365.71,Credit Card,Completed,34.3,Fleet
+EVS0542,2026-03-01,02:00,Delhi,Dwarka Charge Point,DC Fast,CHAdeMO,Hatchback,35,56,83,9.51,22,19.5,185.44,Cash,Completed,23.6,Corporate
+EVS0543,2026-10-20,04:00,Mumbai,Andheri Station,DC Fast,Type 2,Two-wheeler,4,20,67,0.17,5,19.5,3.32,,Cancelled,22.6,Corporate
+EVS0544,2026-03-02,05:15,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Two-wheeler,2,74,100,0.51,5,12.0,6.12,Wallet,Completed,38.0,Individual
+EVS0545,2026-09-17,09:30,Hyderabad,Madhapur Charge Park,AC Slow,Type 2,Sedan,45,19,64,18.86,303,9.5,179.17,Wallet,Completed,42.4,Corporate
+EVS0546,2026-06-10,16:30,Hyderabad,Madhapur Charge Park,AC Slow,CHAdeMO,SUV,63,74,100,4.14,272,11.5,47.61,Cash,Cancelled,23.2,Individual
+EVS0547,2026-04-21,18:30,Delhi,Dwarka Charge Point,AC Slow,Type 2,Sedan,43,32,51,1.92,172,10.5,20.16,Cash,Failed,28.6,Corporate
+EVS0548,2026-10-02,06:00,Chennai,Guindy Charge Hub,AC Fast,CHAdeMO,Two-wheeler,4,59,98,1.4,13,13.0,18.2,Debit Card,Completed,42.9,Corporate
+EVS0549,2026-02-09,08:00,Delhi,Saket Station,AC Slow,Type 2,SUV,65,61,80,0.0,212,11.5,0.0,Cash,Failed,28.2,Fleet
+EVS0550,2026-07-13,07:45,Delhi,Connaught Place Hub,AC Slow,Type 2,SUV,65,42,61,13.01,226,10.5,136.6,Credit Card,Completed,31.2,Fleet
+EVS0551,2026-06-12,12:15,Mumbai,Andheri Station,AC Fast,CHAdeMO,Hatchback,32,44,89,13.45,135,12.0,161.4,Cash,Completed,31.8,Fleet
+EVS0552,2026-07-13,18:30,Pune,Hinjewadi Point,DC Fast,CHAdeMO,Sedan,45,9,62,23.44,62,18.5,433.64,Debit Card,Completed,35.7,Individual
+EVS0553,2026-08-08,16:15,Delhi,Dwarka Charge Point,DC Fast,CHAdeMO,Two-wheeler,7,31,69,2.87,7,19.5,55.97,UPI,Completed,41.7,Fleet
+EVS0554,2026-10-11,15:00,Chennai,T Nagar Station,AC Slow,CHAdeMO,Hatchback,30,38,53,4.11,66,9.5,39.05,Cash,Completed,41.3,Individual
+EVS0555,2026-06-26,07:00,Pune,Baner Charge Station,AC Fast,CCS2,Hatchback,35,9,58,3.94,148,12.0,47.28,Credit Card,Failed,34.9,Corporate
+EVS0556,2026-07-11,03:30,Bengaluru,Electronic City Point,AC Slow,Type 2,Hatchback,32,25,67,0.0,236,9.5,0.0,Cash,Cancelled,39.3,Individual
+EVS0557,2026-11-26,16:00,Chennai,T Nagar Station,AC Fast,CHAdeMO,Two-wheeler,4,41,64,0.81,6,14.0,11.34,Wallet,Completed,19.4,Individual
+EVS0558,2026-02-21,13:45,Mumbai,BKC Charge Hub,AC Fast,Type 2,SUV,65,53,69,9.16,77,13.0,119.08,Cash,Completed,30.9,Individual
+EVS0559,2026-07-06,13:15,Pune,Baner Charge Station,AC Slow,CCS2,Two-wheeler,2,27,79,0.97,17,11.5,11.15,,Completed,42.7,Corporate
+EVS0560,2026-01-21,04:45,Pune,Koregaon Park Hub,AC Slow,CHAdeMO,Sedan,45,63,73,4.28,69,10.5,44.94,Debit Card,Completed,40.5,Individual
+EVS0561,2026-06-16,12:45,Delhi,Connaught Place Hub,AC Slow,Type 2,Two-wheeler,4,23,59,1.41,29,11.5,16.21,UPI,Completed,37.8,Individual
+EVS0562,2026-08-11,15:30,Bengaluru,Indiranagar Station,AC Fast,CCS2,Hatchback,32,14,67,17.74,183,14.0,248.36,UPI,Completed,37.0,Individual
+EVS0563,2026-08-31,22:00,Mumbai,Powai Fast Charge,AC Slow,CHAdeMO,Sedan,45,43,60,0.0,163,10.5,0.0,Cash,Cancelled,33.3,Individual
+EVS0564,2026-08-07,00:15,Mumbai,BKC Charge Hub,DC Fast,Type 2,Sedan,45,23,41,7.78,23,18.5,143.93,Wallet,Completed,28.2,Fleet
+EVS0565,2026-02-26,08:30,Delhi,Dwarka Charge Point,DC Fast,CCS2,Sedan,45,51,88,16.25,43,19.5,316.88,Wallet,Completed,,Individual
+EVS0566,2026-08-09,05:30,Bengaluru,Indiranagar Station,AC Slow,CCS2,Hatchback,30,49,72,6.47 kWh,142,10.5,67.94,Debit Card,Completed,25.6,Individual
+EVS0567,2026-04-18,18:45,Delhi,Connaught Place Hub,AC Slow,Type 2,Sedan,45,54,87,15.27,262,10.5,160.34,Credit Card,Completed,33.7,Corporate
+EVS0568,2026-10-01,23:15,Hyderabad,Hitech City Hub,AC Slow,Type 2,Sedan,45,65,81,0.0,113,10.5,0.0,Credit Card,Cancelled,28.5,Corporate
+EVS0569,2026-09-15,00:15,Chennai,Guindy Charge Hub,DC Fast,CCS2,SUV,65,65,100,5.82,49,19.5,113.49,Credit Card,Cancelled,25.2,Corporate
+EVS0570,2026-10-15,12:45,Hyderabad,Madhapur Charge Park,DC Fast,CCS2,Sedan,48,71,100,1.37,30,17.5,23.98,Credit Card,Failed,22.6,Individual
+EVS0571,2026-06-01,22:30,Mumbai,Powai Fast Charge,AC Slow,Type 2,Hatchback,35,72,100,10.04,177,10.5,105.42,WALLET,Completed,23.6,Corporate
+EVS0572,2026-04-18,17:00,Bengaluru,Whitefield Charge Hub,AC Fast,CHAdeMO,Hatchback,32,43,61,5.38,49,12.0,64.56,Debit Card,Completed,33.8,Fleet
+EVS0573,2026-07-02,07:30,Chennai,OMR Fast Charge,AC Slow,CCS2,SUV,65,60,100,24.41,488,9.5,231.9,UPI,Completed,31.4,Corporate
+EVS0574,2026-08-17,07:45,Hyderabad,Gachibowli Point,DC Fast,Type 2,Two-wheeler,4,34,72,0.0,5,18.5,0.0,Wallet,Cancelled,20.3,Individual
+EVS0575,2026-07-21,21:15,Pune,Hinjewadi Point,AC Slow,Type 2,Sedan,45,70,91,9.54,168,9.5,90.63,UPI,Completed,28.7,Fleet
+EVS0576,2026-11-26,01:15,Delhi,Connaught Place Hub,AC Fast,Type 2,Hatchback,32,9,57,13.82,98,14.0,193.48,Debit Card,Completed,,Corporate
+EVS0577,2026-03-25,09:30,Mumbai,Andheri Station,AC Slow,Type 2,Hatchback,30,51,100,1.32,0,10.5,13.86,Credit Card,Failed,19.4,Corporate
+EVS0578,01/01/2026,07:00,Chennai,OMR Fast Charge,DC Fast,CCS2,Hatchback,30,13,29,0.0 kWh,12,17.5,0.0,Wallet,Cancelled,21.7,Corporate
+EVS0579,2026-07-02,02:30,Chennai,OMR Fast Charge,AC Slow,CCS2,Two-wheeler,2,70,90,0.43,6,10.5,4.51,Credit card,Completed,40.4,Corporate
+EVS0580,2026-06-28,03:30,Bengaluru,Indiranagar Station,AC Slow,CHAdeMO,Two-wheeler,4,31,84,2.05,40,10.5,21.52,Debit Card,Completed,41.3,Corporate
+EVS0581,2026-10-23,13:30,Hyderabad,Hitech City Hub,AC Slow,Type 2,Sedan,45,48,67,8.19,175,11.5,94.18,Debit Card,Completed,42.9,Individual
+EVS0582,2026-03-12,20:15,Pune,Koregaon Park Hub,AC Fast,CCS2,SUV,68,62,100,26.32,239,14.0,368.48,Cash,Completed,30.4,Corporate
+EVS0583,2026-07-05,00:15,Pune,Hinjewadi Point,DC Fast,CCS2,Sedan,48,18,65,23.08,62,18.5,426.98,Cash,Completed,29.8,Individual
+EVS0584,2026-01-29,23:15,Hyderabad,Hitech City Hub,AC Slow,CHAdeMO,SUV,65,25,53,17.69,304,11.5,203.44,Credit Card,Completed,27.4,Individual
+EVS0585,2026-01-16,04:30,Delhi,Connaught Place Hub,AC Fast,Type 2,SUV,63,21,73,32.64,322,14.0,456.96,Credit Card,Completed,19.9,Corporate
+EVS0586,2026-08-16,20:00,Pune,Koregaon Park Hub,AC Slow,Type 2,Sedan,48,25,68,21.05,397,10.5,221.03,Credit Card,Completed,19.5,Corporate
+EVS0587,2026-10-20,16:30,Hyderabad,Madhapur Charge Park,DC Fast,Type 2,Sedan,45,9,44,16.48,42,19.5,321.36,Wallet,Completed,41.3,Fleet
+EVS0588,2026-02-09,22:45,Hyderabad,Gachibowli Point,DC Fast,CCS2,Two-wheeler,4,35,70,0.35,5,18.5,6.47,Wallet,Failed,38.7,Individual
+EVS0589,2026-01-15,07:30,HYDERABAD,Hitech City Hub,AC Fast,CHAdeMO,Two-wheeler,4,42,58,0.58,5,13.0,7.54,UPI,Completed,19.6,Corporate
+EVS0590,2026-01-25,10:00,Hyderabad,Gachibowli Point,AC Fast,Type 2,Sedan,45,12,37,0.0,94,12.0,0.0,Debit Card,Cancelled,36.8,Fleet
+EVS0591,15/09/2026,04:00,Mumbai,Powai Fast Charge,AC Slow,CCS2,SUV,68,53,71,0.0,223,9.5,0.0,Wallet,Failed,32.7,Individual
+EVS0592,2026-03-24,16:30,Chennai,T Nagar Station,AC Slow,Type 2,Sedan,48,18,68,21.57,472,10.5,₹226.49,Debit Card,Completed,,Corporate
+EVS0593,2026-01-08,04:30,Pune,Baner Charge Station,AC Slow,Type 2,Two-wheeler,4,34,83,0.0,38,10.5,0.0,,Cancelled,20.4,Fleet
+EVS0594,2026-08-31,08:45,Bengaluru,Electronic City Point,AC Fast,Type 2,Sedan,43,43,89,1.88,137,12.0,22.56,UPI,Cancelled,42.3,Fleet
+EVS0595,2026-06-10,11:00,Hyderabad,Madhapur Charge Park,AC Fast,CCS2,SUV,68,60,100,7.23,247,13.0,93.99,Cash,Failed,29.3,Corporate
+EVS0596,2026-02-07,07:45,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,Hatchback,32,9,28,0.64 kWh,15,18.5,11.84,,Failed,26.7,Fleet
+EVS0597,2026-07-25,10:00,Delhi,Dwarka Charge Point,DC Fast,CCS2,Two-wheeler,2,18,39,0.43,5,19.5,8.38,Cash,Completed,30.2,Corporate
+EVS0598,2026-06-13,18:00,Delhi,Saket Station,AC Fast,CCS2,Hatchback,32,66,78,3.8,28,14.0,53.2,UPI,Completed,41.4,Fleet
+EVS0599,2026-02-12,04:00,Pune,Koregaon Park Hub,AC Fast,CCS2,Sedan,43,35,46,5.06,40,14.0,70.84,UPI,Completed,25.5,Corporate
+EVS0600,2026-03-26,06:30,Pune,Koregaon Park Hub,AC Fast,CCS2,Sedan,45,31,44,5.26,43,14.0,73.64,Wallet,Completed,31.4,Individual
+EVS0601,2026-03-16,10:30,Delhi,Connaught Place Hub,AC Fast,Type 2,SUV,68,9,54,7.93,232,13.0,103.09,,Failed,41.3,Fleet
+EVS0602,2026-01-19,06:15,Chennai,T Nagar Station,AC Slow,CHAdeMO,Two-wheeler,4,74,84,0.0,8,10.5,0.0,Cash,Failed,37.4,Corporate
+EVS0603,09/01/2026,09:30,Pune,Baner Charge Station,AC Slow,Type 2,SUV,65,32,85,34.29,622,9.5,325.75,Wallet,Completed,34.2,Fleet
+EVS0604,2026-08-23,13:30,Pune,Hinjewadi Point,AC Fast,CHAdeMO,SUV,65,62,100,26.55,198,13.0,345.15,Cash,Completed,22.1,Fleet
+EVS0605,2026-11-12,13:00,Pune,Koregaon Park Hub,AC Fast,CHAdeMO,Two-wheeler,4,20,35,0.62,5,12.0,7.44,Cash,Completed,41.2,Individual
+EVS0606,2026-04-11,15:00,Delhi,Dwarka Charge Point,AC Fast,CCS2,Hatchback,32,61,84,6.8,60,14.0,95.2,Wallet,Completed,40.7,Corporate
+EVS0607,2026-06-07,13:15,Delhi,Connaught Place Hub,DC Fast,CCS2,Two-wheeler,2,55,79,0.47,5,18.5,8.7,UPI,Completed,18.4,Individual
+EVS0608,2026-11-12,20:45,Chennai,OMR Fast Charge,DC Fast,CHAdeMO,SUV,65,29,75,0.0,82,18.5,₹0.0,Wallet,Cancelled,21.2,Corporate
+EVS0609,2026-09-16,03:45,Pune,Baner Charge Station,DC Fast,CCS2,Sedan,48,48,91,18.82,40,18.5,348.17,Cash,Completed,22.0,Fleet
+EVS0610,2026-10-20,12:00,Bengaluru,Electronic City Point,AC Slow,CHAdeMO,Hatchback,30,63,73,0.0,47,10.5,0.0,Credit Card,Failed,67.0,Corporate
+EVS0611,2026-01-27,08:00,Delhi,,AC Fast,CHAdeMO,Sedan,45,36,65,1.2,113,13.0,15.6,UPI,Cancelled,34.0,Corporate
+EVS0612,2026-04-17,12:00,Hyderabad,Gachibowli Point,Ac Slow,Type 2,Two-wheeler,2,21,40,0.04,5,10.5,0.42,,Cancelled,19.8,Corporate
+EVS0613,2026-04-02,21:00,Hyderabad,Hitech City Hub,AC Slow,CCS2,Two-wheeler,7,48,98,3.72,62,10.5,39.06,Debit Card,Completed,30.1,Corporate
+EVS0614,2026-09-23,16:15,Mumbai,BKC Charge Hub,DC Fast,CCS2,Hatchback,32,74,100,0.0,23,18.5,0.0,UPI,Failed,40.5,Individual
+EVS0615,2026-10-10,20:30,Chennai,T Nagar Station,AC Slow,CHAdeMO,Sedan,43,24,51,10.85,242,10.5,113.92,Wallet,Completed,28.9,Fleet
+EVS0616,2026-09-07,13:45,Bengaluru,Indiranagar Station,AC Fast,CHAdeMO,Sedan,45,43,78,14.18 kWh,108,13.0,184.34,,Completed,38.4,Corporate
+EVS0617,19/09/2026,08:45,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,Two-wheeler,7,33,79,3.06,7,17.5,53.55,Cash,Completed,26.8,Individual
+EVS0618,2026-03-16,10:00,Hyderabad,Hitech City Hub,AC Slow,CCS2,SUV,68,31,63,20.22,409,10.5,212.31,UPI,Completed,,Individual
+EVS0619,2026-10-15,08:00,Pune,Baner Charge Station,DC Fast,CHAdeMO,SUV,65,16,50,20.7,52,18.5,382.95,Wallet,Completed,35.1,Fleet
+EVS0620,2026-08-20,05:30,Chennai,Guindy Charge Hub,AC Fast,CCS2,Sedan,45,14,55,18.08,153,13.0,235.04,Credit Card,Completed,32.4,Fleet
+EVS0621,2026-01-21,10:00,Hyderabad,Hitech City Hub,DC Fast,CCS2,Hatchback,35,44,62,1.65,13,19.5,₹32.17,UPI,Failed,38.7,Fleet
+EVS0622,2026-07-21,09:45,Delhi,,AC Fast,CHAdeMO,SUV,65,52,87,20.38,177,13.0,264.94,UPI,Completed,39.1,Corporate
+EVS0623,2026-03-29,02:15,Hyderabad,Madhapur Charge Park,AC Slow,CCS2,Sedan,43,9,27,0.0,151,10.5,0.0,Cash,Cancelled,42.7,Corporate
+EVS0624,29/03/2026,04:45,Hyderabad,Hitech City Hub,AC Fast,Type 2,Hatchback,30,14,43,0.78,73,13.0,10.14,Debit Card,Cancelled,39.5,Corporate
+EVS0625,2026-06-14,23:45,Pune,Hinjewadi Point,DC Fast,Type 2,Two-wheeler,2,74,100,0.48,5,19.5,9.36,Debit Card,Completed,37.2,Corporate
+EVS0626,2026-08-28,12:15,Hyderabad,Gachibowli Point,AC Fast,Type 2,Sedan,45,17,31,6.77,52,12.0,81.24,Debit Card,Completed,23.2,Corporate
+EVS0627,2026-07-06,12:45,Mumbai,Powai Fast Charge,DC Fast,CHAdeMO,SUV,65,66,100,20.13,58,17.5,352.27,Credit Card,Completed,37.5,Individual
+EVS0628,2026-02-26,07:00,Hyderabad,Gachibowli Point,AC Fast,Type 2,Two-wheeler,4,47,93,1.86,16,13.0,24.18,Debit Card,Completed,18.7,Corporate
+EVS0629,2026-08-09,16:30,Mumbai,BKC Charge Hub,AC Fast,CCS2,SUV,65,23,68,6.56,204,14.0,91.84,Debit Card,Cancelled,27.2,Individual
+EVS0630,2026-08-10,03:00,Delhi,Saket Station,AC Fast,Type 2,Two-wheeler,4,45,67,0.21,7,13.0,2.73,UPI,Cancelled,23.5,Individual
+EVS0631,2026-07-21,03:15,Hyderabad,Madhapur Charge Park,dc fast,CHAdeMO,SUV,65,16,60,2.58,74,18.5,47.73,Debit Card,Cancelled,30.4,Individual
+EVS0632,2026-03-29,10:00,Bengaluru,Whitefield Charge Hub,AC Fast,Type 2,SUV,65,8,24,9.54,91,14.0,133.56,Debit Card,Completed,40.5,Individual
+EVS0633,2026-01-05,19:30,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,Two-wheeler,7,50,61,0.7,5,18.5,12.95,UPI,Completed,30.2,Individual
+EVS0634,2026-02-21,09:30,Pune,Koregaon Park Hub,AC Slow,CCS2,Hatchback,30,45,69,7.09,148,10.5,74.44,Debit Card,Completed,42.7,Fleet
+EVS0635,2026-11-02,15:00,Delhi,Dwarka Charge Point,AC Fast,CHAdeMO,SUV,65,66,76,1.7,64,13.0,22.1,Cash,Failed,36.2,Individual
+EVS0636,10/04/2026,12:00,Bengaluru,,AC Fast,CHAdeMO,Sedan,45,53,94,16.35,135,14.0,228.9,Cash,Completed,40.5,Fleet
+EVS0637,2026-10-24,16:30,Mumbai,Powai Fast Charge,AC Slow,Type 2,SUV,65,50,85,22.7,401,10.5,238.35,Wallet,Completed,37.9,Corporate
+EVS0638,2026-11-16,17:15,Chennai,T Nagar Station,AC Fast,CCS2,Hatchback,30,71,100,7.91,69,13.0,102.83,Debit Card,Completed,19.6,Fleet
+EVS0639,2026-01-01,01:30,Hyderabad,Hitech City Hub,AC Fast,CCS2,Hatchback,32,44,91,1.36,110,14.0,19.04,Debit Card,Cancelled,37.6,Corporate
+EVS0640,2026-05-29,07:00,Delhi,Dwarka Charge Point,DC Fast,CCS2,Sedan,43,42,61,8.82,21,18.5,₹163.17,Credit Card,Completed,38.3,Corporate
+EVS0641,2026-10-24,04:15,Pune,Koregaon Park Hub,AC Fast,Type 2,Two-wheeler,2,41,70,0.58,5,13.0,7.54,Wallet,Completed,31.9,Fleet
+EVS0642,2026-06-10,16:30,Chennai,T Nagar Station,AC Slow,CCS2,SUV,68,31,65,2.4,387,11.5,27.6,Wallet,Failed,85.0,Fleet
+EVS0643,2026-07-11,04:30,Pune,Hinjewadi Point,AC Slow,CCS2,Hatchback,35,19,37,1.58,133,10.5,16.59,Credit Card,Failed,28.1,Individual
+EVS0644,2026-05-29,18:45,Pune,Baner Charge Station,DC Fast,CCS2,Two-wheeler,2,18,31,0.24,5,17.5,4.2,UPI,Completed,21.0,Corporate
+EVS0645,2026-06-04,20:30,Delhi,Saket Station,AC fast,Type 2,Hatchback,32,74,93,6.03,13,19.5,117.59,Wallet,Completed,33.6,Individual
+EVS0646,16/09/2026,14:45,Hyderabad,Hitech City Hub,AC Slow,Type 2,Hatchback,32,23,66,12.38,200,10.5,129.99,Debit Card,Completed,28.1,Individual
+EVS0647,2026-03-29,16:15,Bengaluru,Indiranagar Station,DC Fast,CCS2,SUV,68,23,60,22.88,50,17.5,400.4,Debit Card,Completed,25.2,Individual
+EVS0648,2026-01-15,09:45,Mumbai,BKC Charge Hub,AC Fast,CHAdeMO,SUV,65,58,92,0.0,194,12.0,0.0,Wallet,Cancelled,18.3,Fleet
+EVS0649,2026-07-03,16:15,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,Two-wheeler,2,53,71,0.35,5,19.5,6.82,Cash,Completed,27.8,Individual
+EVS0650,2026-07-21,02:45,Bengaluru,Indiranagar Station,DC Fast,CCS2,Sedan,45,51,90,17.95,41,18.5,332.07,Cash,Completed,34.5,Corporate
+EVS0651,2026-01-24,00:15,Delhi,Connaught Place Hub,DC Fast,Type 2,SUV,65,49,96,0.0,85,18.5,0.0,UPI,Cancelled,30.5,Corporate
+EVS0652,2026-02-01,19:30,Pune,Hinjewadi Point,AC Fast,Type 2,Sedan,45,21,42,0.0,93,14.0,0.0,UPI,Cancelled,29.0,Fleet
+EVS0653,2026-04-13,06:30,Mumbai,Andheri Station,DC Fast,CCS2,Hatchback,32,49,65,1.3,11,19.5,25.35,Debit Card,Failed,23.6,Corporate
+EVS0654,2026-01-03,11:45,Bengaluru,Electronic City Point,AC Fast,CHAdeMO,Sedan,43,11,61,23.05,178,12.0,276.6,UPI,Completed,26.5,Corporate
+EVS0655,2026-02-04,14:45,Delhi,Saket Station,AC fast,CCS2,Two-wheeler,4,34,80,0.0,5,18.5,0.0,UPI,Failed,32.2,Individual
+EVS0656,2026-05-09,12:30,Mumbai,BKC Charge Hub,AC Fast,Type 2,Hatchback,30,71,95,6.41,45,13.0,83.33,Debit Card,Completed,19.9,Corporate
+EVS0657,2026-01-16,01:30,Bengaluru,Indiranagar Station,DC Fast,CCS2,SUV,68,15,59,30.5,79,17.5,533.75,Credit Card,Completed,26.4,Individual
+EVS0658,2026-08-02,19:00,Bengaluru,Electronic City Point,AC Slow,CCS2,SUV,63,38,79,23.11,415,9.5,219.54,Credit Card,Completed,24.8,Individual
+EVS0659,2026-01-14,06:45,Hyderabad,Madhapur Charge Park,AC Slow,CHAdeMO,Two-wheeler,4,52,89,1.44,22,10.5,15.12,UPI,Completed,31.8,Individual
+EVS0660,2026-06-30,06:30,Pune,Koregaon Park Hub,AC Fast,Type 2,Sedan,48,62,100,1.66,123,14.0,23.24,Credit Card,Failed,23.8,Corporate
+EVS0661,2026-05-25,01:30,Hyderabad,Gachibowli Point,AC Slow,CHAdeMO,Two-wheeler,2,9,34,0.0,8,9.5,0.0,Credit Card,Cancelled,43.0,Individual
+EVS0662,2026-04-23,14:30,Mumbai,Andheri Station,AC Fast,CHAdeMO,Two-wheeler,2,17,31,0.26,5,13.0,3.38,Debit Card,Completed,39.7,Individual
+EVS0663,2026-03-12,16:15,Mumbai,Andheri Station,AC Fast,CHAdeMO,SUV,63,14,46,21.37,171,14.0,299.18,Cash,Completed,23.3,Fleet
+EVS0664,2026-05-19,08:45,Delhi,Dwarka Charge Point,AC Slow,Type 2,Hatchback,32,64,100,11.9,185,9.5,113.05,UPI,Completed,25.0,Corporate
+EVS0665,2026-01-27,21:30,Pune,Hinjewadi Point,AC Fast,CHAdeMO,Hatchback,35,57,95,2.96,98,13.0,38.48,upi,Cancelled,41.4,Corporate
+EVS0666,2026-02-25,17:45,Chennai,Guindy Charge Hub,AC Fast,CHAdeMO,Sedan,43,51,100,20.37,197,14.0,285.18,Debit Card,Completed,39.5,Corporate
+EVS0667,2026-05-24,21:30,Pune,Hinjewadi Point,AC Fast,Type 2,SUV,65,56,95,26.09,196,13.0,339.17,Cash,Completed,25.4,Corporate
+EVS0668,2026-06-14,08:15,Pune,,AC Slow,CCS2,SUV,65,42,94,7.86,514,9.5,74.67,UPI,Failed,29.0,Fleet
+EVS0669,2026-06-10,02:45,Hyderabad,Hitech City Hub,AC Fast,CCS2,Two-wheeler,4,60,73,0.13,5,12.0,1.56,Debit Card,Failed,24.5,Fleet
+EVS0670,2026-10-24,10:00,Bengaluru,Electronic City Point,AC Slow,CHAdeMO,Sedan,45,14,38,0.98,163,9.5,9.31,Credit Card,Failed,19.5,Corporate
+EVS0671,2026-09-19,02:15,Chennai,OMR Fast Charge,AC Fast,CCS2,Hatchback,32,13,61,0.0,104,12.0,₹0.0,Cash,Cancelled,27.3,Corporate
+EVS0672,2026-07-11,15:30,Pune,Baner Charge Station,AC Slow,Type 2,,4,26,37,0.1,7,10.5,1.05,Credit Card,Cancelled,27.2,Fleet
+EVS0673,2026-01-17,21:15,Bengaluru,Indiranagar Station,DC Fast,CHAdeMO,Hatchback,30,35,65,2.21,26,18.5,40.88,UPI,Cancelled,41.9,Individual
+EVS0674,2026-10-22,09:15,Mumbai,Andheri Station,DC Fast,Type 2,Two-wheeler,2,75,88,0.26,5,19.5,5.07,Debit Card,Completed,23.8,Fleet
+EVS0675,2026-04-28,14:45,Delhi,Connaught Place Hub,AC Slow,CHAdeMO,Sedan,48,60,93,3.55,313,9.5,33.73,Credit Card,Cancelled,41.1,Individual
+EVS0676,2026-10-22,15:15,Pune,Hinjewadi Point,DC Fast,CCS2,Sedan,45,44,75,0.0,31,17.5,0.0,UPI,Failed,22.2,Fleet
+EVS0677,2026-03-09,16:45,Chennai,T Nagar Station,DC Fast,CCS2,Two-wheeler,2,24,36,0.25,5,17.5,4.38,Credit Card,Completed,28.1,Corporate
+EVS0678,2026-02-07,23:30,Bengaluru,Indiranagar Station,DC Fast,CCS2,SUV,63,51,82,19.5,58,17.5,341.25,Wallet,Completed,36.5,Fleet
+EVS0679,2026-11-29,14:45,Chennai,T Nagar Station,AC Fast,CCS2,Sedan,45,73,88,6.15,55,12.0,73.8,Credit Card,Completed,30.7,Corporate
+EVS0680,2026-04-02,04:00,Chennai,Guindy Charge Hub,AC Slow,CHAdeMO,Sedan,45,71,100,1.16,203,11.5,13.34,Credit Card,Cancelled,28.8,Fleet
+EVS0681,2026-03-28,09:30,Mumbai,Powai Fast Charge,DC Fast,Type 2,SUV,63,52,80,0.0,37,18.5,0.0,Credit Card,Cancelled,34.7,Individual
+EVS0682,2026-07-09,06:30,Hyderabad,Madhapur Charge Park,AC Slow,CCS2,Sedan,43,13,57,18.69,289,10.5,196.25,Wallet,Completed,31.0,Fleet
+EVS0683,2026-07-01,02:15,Chennai,Guindy Charge Hub,AC Slow,Type 2,Hatchback,35,63,100,12.08,273,10.5,126.84,Debit Card,Completed,21.9,Fleet
+EVS0684,2026-11-17,01:00,Chennai,OMR Fast Charge,AC Fast,Type 2,Hatchback,32,12,49,2.67,82,13.0,34.71,Cash,Failed,27.4,Individual
+EVS0685,2026-11-22,02:15,Delhi,Connaught Place Hub,AC Slow,CCS2,SUV,68,27,68,29.07,509,11.5,334.31,UPI,Completed,30.3,Corporate
+EVS0686,2026-11-23,11:45,Bengaluru,Electronic City Point,DC Fast,CHAdeMO,Sedan,43,61,100,15.64,41,19.5,304.98,Credit Card,Completed,39.9,Individual
+EVS0687,2026-02-27,09:45,Chennai,T Nagar Station,DC Fast,CCS2,Two-wheeler,7,58,100,2.8,6,19.5,₹54.6,Credit Card,Completed,34.6,Individual
+EVS0688,2026-11-04,13:15,Bengaluru,Whitefield Charge Hub,AC Fast,CCS2,SUV,63,52,100,2.9,280,13.0,37.7,Debit Card,Cancelled,30.7,Fleet
+EVS0689,2026-01-28,08:45,Hyderabad,Madhapur Charge Park,DC Fast,Type 2,SUV,65,48,84,22.42,54,19.5,437.19,Debit Card,Completed,33.9,Individual
+EVS0690,2026-06-18,04:00,Chennai,Guindy Charge Hub,AC Fast,Type 2,Two-wheeler,4,29,73,0.41,16,12.0,4.92,,Failed,20.3,Corporate
+EVS0691,2026-04-28,09:15,Chennai,T Nagar Station,AC Fast,CCS2,Hatchback,30,74,97,0.66,68,13.0,8.58,Wallet,Failed,23.4,Corporate
+EVS0692,2026-06-04,00:15,Bengaluru,Electronic City Point,AC Slow,CHAdeMO,Hatchback,30,75,91,4.71,74,11.5,54.16,Credit Card,Completed,18.8,Corporate
+EVS0693,2026-03-19,03:45,Hyderabad,Hitech City Hub,AC Fast,CHAdeMO,Two-wheeler,4,42,57,0.14,5,14.0,1.96,Debit Card,Failed,37.6,Fleet
+EVS0694,2026-07-12,09:45,Mumbai,BKC Charge Hub,DC Fast,Type 2,Hatchback,32,43,82,1.15,34,18.5,21.27,Wallet,Failed,32.0,Fleet
+EVS0695,2026-08-20,07:00,Chennai,T Nagar Station,DC Fast,Type 2,Sedan,48,10,51,20.18,55,18.5,373.33,Wallet,Completed,27.2,Corporate
+EVS0696,2026-09-08,18:15,Hyderabad,Hitech City Hub,DC Fast,Type 2,SUV,65,26,76,34.94,90,17.5,611.45,Wallet,Completed,33.4,Fleet
+EVS0697,2026-06-14,22:45,Mumbai,,DC Fast,CCS2,,43,71,97,10.76,30,18.5,199.06,Credit Card,Completed,36.9,Fleet
+EVS0698,2026-02-09,12:15,Mumbai,BKC Charge Hub,AC Fast,Type 2,SUV,65,49,88,6.47,262,12.0,₹77.64,Cash,Cancelled,36.7,Individual
+EVS0699,2026-07-24,00:30,Bengaluru,Whitefield Charge Hub,AC Fast,CCS2,Hatchback,30,130,100,1.04,78,14.0,14.56,,Failed,36.0,Corporate
+EVS0700,2026-09-23,19:30,Chennai,T Nagar Station,DC Fast,CCS2,SUV,65,29,48,11.58,32,18.5,214.23,Credit Card,Completed,41.4,Corporate
+EVS0701,2026-06-09,22:15,Delhi,Connaught Place Hub,AC Slow,CHAdeMO,Sedan,48,9,39,13.87,261,10.5,145.63,UPI,Completed,31.4,Fleet
+EVS0702,2026-04-09,08:30,Hyderabad,Gachibowli Point,AC Slow,CHAdeMO,Two-wheeler,4,16,48,1.29,23,10.5,13.54,Debit Card,Completed,27.2,Fleet
+EVS0703,2026-03-06,16:45,Chennai,T Nagar Station,DC Fast,CHAdeMO,Sedan,43,27,43,0.0,15,18.5,0.0,Cash,Failed,33.1,Corporate
+EVS0704,2026-03-15,05:45,Mumbai,BKC Charge Hub,DC Fast,CCS2,Two-wheeler,4,29,39,0.0,5,18.5,0.0,UPI,Failed,40.4,Individual
+EVS0705,2026-07-17,22:45,Bengaluru,Indiranagar Station,DC Fast,CCS2,Two-wheeler,7,68,98,0.2,5,17.5,3.5,Cash,Cancelled,25.9,Individual
+EVS0706,2026-03-03,17:45,Mumbai,Powai Fast Charge,AC Slow,CCS2,Sedan,45,26,63,16.52,338,11.5,189.98,Credit Card,Completed,18.6,Fleet
+EVS0707,2026-01-06,06:45,Pune,Koregaon Park Hub,DC Fast,CHAdeMO,SUV,68,35,84,33.05,79,18.5,611.42,Credit Card,Completed,18.1,Fleet
+EVS0708,2026-01-23,22:30,Chennai,T Nagar Station,AC Slow,CHAdeMO,SUV,65,72,82,0.65,131,9.5,6.17,UPI,Cancelled,42.3,Individual
+EVS0709,2026-11-10,22:15,Delhi,Saket Station,AC Fast,CHAdeMO,Two-wheeler,7,30,70,2.88,20,12.0,34.56,Credit Card,Completed,39.8,Individual
+EVS0710,2026-04-10,20:00,Hyderabad,Gachibowli Point,Ac Slow,CHAdeMO,Hatchback,30,64,100,1.1 kWh,81,13.0,14.3,Debit Card,Failed,40.4,Individual
+EVS0711,2026-05-17,02:15,Mumbai,Andheri Station,DC Fast,Type 2,SUV,63,59,95,0.0,49,17.5,0.0,Debit Card,Failed,33.2,Corporate
+EVS0712,2026-02-14,18:45,Mumbai,BKC Charge Hub,AC Fast,Type 2,Sedan,43,47,74,2.88,94,12.0,34.56,UPI,Failed,22.6,Individual
+EVS0713,2026-06-07,21:15,Bengaluru,Electronic City Point,AC Fast,CHAdeMO,Hatchback,32,9,32,7.42,54,14.0,103.88,upi,Completed,25.8,Fleet
+EVS0714,2026-04-13,05:30,Delhi,Dwarka Charge Point,AC Fast,CHAdeMO,Sedan,45,25,71,19.52,192,13.0,253.76,Wallet,Completed,24.6,Fleet
+EVS0715,2026-03-21,17:15,Chennai,Guindy Charge Hub,DC Fast,CCS2,SUV,65,74,100,1.77,36,18.5,32.74,Debit Card,Failed,34.2,Corporate
+EVS0716,2026-01-17,03:15,Chennai,T Nagar Station,AC Slow,Type 2,SUV,65,19,61,28.25,481,10.5,296.62,Wallet,Completed,32.7,Fleet
+EVS0717,2026-06-22,20:00,Mumbai,BKC Charge Hub,AC Fast,CCS2,Hatchback,32,21,71,1.52,115,12.0,18.24,Debit Card,Cancelled,22.1,Corporate
+EVS0718,2026-11-04,10:45,Bengaluru,Electronic City Point,AC Slow,CCS2,Two-wheeler,7,63,98,2.39,41,10.5,25.1,Debit Card,Completed,19.0,Individual
+EVS0719,2026-06-03,19:15,Mumbai,Powai Fast Charge,AC Slow,Type 2,Two-wheeler,7,42,88,3.09,51,9.5,29.35,Credit Card,Completed,34.6,Individual
+EVS0720,2026-03-30,09:30,Hyderabad,Hitech City Hub,AC Fast,Type 2,Sedan,45,66,100,13.97,129,12.0,167.64,Credit Card,Completed,39.4,Fleet
+EVS0721,2026-07-21,22:15,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,Sedan,45,55,65,1.1,9,18.5,20.35,Wallet,Failed,38.8,Corporate
+EVS0722,21/07/2026,17:00,Bengaluru,Indiranagar Station,AC Slow,CCS2,Two-wheeler,4,48,66,0.17,15,10.5,1.79,Cash,Cancelled,18.7,Corporate
+EVS0723,2026-03-12,15:15,Bengaluru,Whitefield Charge Hub,AC Slow,Type 2,SUV,65,51,93,28.52,630,11.5,327.98,Debit Card,Completed,28.9,Fleet
+EVS0724,2026-03-25,12:00,Pune,Koregaon Park Hub,DC Fast,Type 2,Sedan,48,27,55,0.0,26,19.5,0.0,Debit Card,Cancelled,35.2,Individual
+EVS0725,2026-09-06,20:45,Delhi,Dwarka Charge Point,AC Fast,Type 2,Hatchback,32,48,66,5.73,53,14.0,80.22,Credit card,Completed,28.6,Corporate
+EVS0726,2026-08-06,17:45,Delhi,Saket Station,AC Slow,Type 2,Two-wheeler,4,68,100,1.21,19,10.5,12.71,Credit Card,Completed,18.2,Corporate
+EVS0727,2026-07-07,01:30,Mumbai,Andheri Station,AC Fast,CCS2,Sedan,48,63,76,0.61,45,12.0,7.32,Debit Card,Cancelled,34.9,Individual
+EVS0728,2026-11-02,03:30,Mumbai,Powai Fast Charge,AC Fast,Type 2,Sedan,45,53,89,14.31,115,13.0,186.03,Cash,Completed,36.5,Individual
+EVS0729,2026-11-13,07:45,Bengaluru,Whitefield Charge Hub,AC Slow,Type 2,Hatchback,32,26,76,3.92,281,10.5,41.16,Debit Card,Cancelled,27.3,Individual
+EVS0730,2026-04-05,23:30,Mumbai,Powai Fast Charge,DC Fast,CHAdeMO,Hatchback,35,73,88,4.97,12,18.5,91.94,UPI,Completed,38.9,Fleet
+EVS0731,2026-07-11,18:45,Hyderabad,Hitech City Hub,AC Slow,CCS2,SUV,65,73,100,18.44,378,10.5,193.62,Debit Card,Completed,36.7,Individual
+EVS0732,2026-08-01,21:15,Chennai,T Nagar Station,DC Fast,CCS2,Hatchback,35,31,84,17.38,42,17.5,304.15,Wallet,Completed,33.0,Corporate
+EVS0733,2026-10-29,13:30,Chennai,Guindy Charge Hub,AC Slow,CCS2,Sedan,45,10,65,2.34,465,9.5,22.23,Wallet,Failed,41.2,Individual
+EVS0734,2026-07-19,08:45,Chennai,OMR Fast Charge,AC Fast,CHAdeMO,SUV,65,64,83,12.01,93,14.0,168.14,Cash,Completed,42.2,Corporate
+EVS0735,2026-08-28,00:15,Pune,Baner Charge Station,DC Fast,CHAdeMO,SUV,63,34,77,6.46,71,18.5,119.51,Credit Card,Cancelled,33.6,Corporate
+EVS0736,2026-02-19,12:15,Pune,Hinjewadi Point,AC Fast,Type 2,Hatchback,32,70,95,7.64,63,13.0,99.32,Cash,Completed,25.2,Individual
+EVS0737,2026-11-19,03:30,Delhi,Saket Station,AC Fast,CHAdeMO,Two-wheeler,4,35,71,1.53,12,13.0,19.89,Cash,Completed,27.8,Fleet
+EVS0738,2026-08-26,20:15,Pune,Baner Charge Station,AC Fast,Type 2,SUV,68,28,49,13.71,121,12.0,164.52,Wallet,Completed,32.5,Fleet
+EVS0739,2026-06-16,19:15,Pune,Hinjewadi Point,AC Fast,CHAdeMO,Sedan,43,36,54,0.0,70,12.0,0.0,Wallet,Cancelled,35.1,Fleet
+EVS0740,2026-06-15,04:30,Hyderabad,Hitech City Hub,DC Fast,Type 2,Two-wheeler,4,28,67,1.49,5,18.5,27.57,Credit Card,Completed,32.4,Fleet
+EVS0741,2026-03-23,07:45,Bengaluru,Electronic City Point,DC Fast,Type 2,Two-wheeler,4,30,69,1.53,5,17.5,26.78,UPI,Completed,36.7,Corporate
+EVS0742,2026-10-01,22:00,Delhi,Dwarka Charge Point,AC Fast,CCS2,Two-wheeler,7,17,53,0.68,25,12.0,8.16,UPI,Failed,25.3,Fleet
+EVS0743,2026-03-16,08:00,Delhi,Saket Station,AC Slow,Type 2,SUV,68,73,100,18.54,392,11.5,213.21,Debit Card,Completed,28.3,Fleet
+EVS0744,2026-05-14,10:30,Bengaluru,Electronic City Point,AC Slow,CCS2,Two-wheeler,4,41,57,0.0,11,9.5,₹0.0,Debit Card,Cancelled,37.7,Corporate
+EVS0745,2026-10-16,11:30,CHENNAI,T Nagar Station,DC Fast,CHAdeMO,SUV,63,25,44,11.78,26,17.5,206.15,Credit Card,Completed,32.2,Fleet
+EVS0746,2026-11-23,07:00,Pune,Hinjewadi Point,DC Fast,CHAdeMO,Two-wheeler,4,27,81,1.96,5,18.5,36.26,Debit Card,Completed,21.7,Individual
+EVS0747,2026-11-28,05:45,Chennai,OMR Fast Charge,AC Fast,CCS2,Two-wheeler,7,29,61,0.23,19,13.0,2.99,Wallet,Cancelled,18.4,Individual
+EVS0748,2026-09-13,14:00,Chennai,Guindy Charge Hub,AC Slow,CHAdeMO,SUV,65,36,55,11.56,233,9.5,109.82,Credit Card,Completed,36.5,Fleet
+EVS0749,2026-08-17,18:15,Delhi,Connaught Place Hub,AC Slow,CCS2,Two-wheeler,2,50,92,0.75,16,9.5,7.12,Credit Card,Completed,35.2,Corporate
+EVS0750,2026-02-02,04:30,Bengaluru,Whitefield Charge Hub,AC Slow,Type 2,Two-wheeler,4,13,61,1.79,28,10.5,₹18.8,Credit Card,Completed,24.1,Corporate
+EVS0751,2026-09-01,06:00,Pune,Baner Charge Station,AC Fast,CHAdeMO,Hatchback,30,48,98,13.42,100,14.0,187.88,Credit Card,Completed,33.0,Fleet
+EVS0752,2026-07-28,19:30,Mumbai,Andheri Station,AC Slow,CHAdeMO,Two-wheeler,2,64,100,0.66,14,11.5,7.59,Credit Card,Completed,26.2,Fleet
+EVS0753,2026-04-04,15:00,Mumbai,Andheri Station,AC Fast,CHAdeMO,SUV,65,39,70,18.84,172,13.0,244.92,Wallet,Completed,30.4,Individual
+EVS0754,2026-04-29,06:30,Hyderabad,Madhapur Charge Park,Ac Slow,CCS2,SUV,63,64,95,19.68,152,13.0,255.84,Debit Card,Completed,37.2,Fleet
+EVS0755,2026-11-09,21:15,Hyderabad,Gachibowli Point,DC Fast,CHAdeMO,SUV,65,27,57,17.77,49,19.5,346.51,Wallet,Completed,34.3,Fleet
+EVS0756,2026-06-11,14:30,Delhi,Dwarka Charge Point,AC Fast,CHAdeMO,Sedan,45,68,97,12.45,102,13.0,161.85,Wallet,Completed,37.1,Individual
+EVS0757,2026-04-17,21:30,Pune,Koregaon Park Hub,AC Slow,CCS2,Two-wheeler,4,25,64,1.61,34,9.5,15.3,UPI,Completed,26.0,Fleet
+EVS0758,2026-06-16,23:45,Chennai,Guindy Charge Hub,DC Fast,CHAdeMO,Sedan,45,72,100,13.25,27,17.5,231.88,Wallet,Completed,41.8,Individual
+EVS0759,2026-05-22,17:30,Delhi,Dwarka Charge Point,AC Fast,CCS2,Two-wheeler,4,43,91,1.91,14,12.0,22.92,UPI,Completed,29.8,Corporate
+EVS0760,2026-06-17,18:30,Hyderabad,Madhapur Charge Park,AC Fast,CHAdeMO,Two-wheeler,4,27,74,0.0,15,13.0,0.0,Debit Card,Cancelled,35.2,Individual
+EVS0761,2026-06-20,06:30,Hyderabad,,DC Fast,CHAdeMO,SUV,65,65,88,13.71,30,19.5,267.35,UPI,Completed,21.5,Corporate
+EVS0762,2026-09-16,10:45,Pune,Koregaon Park Hub,AC Fast,CHAdeMO,Two-wheeler,7,14,57,0.0,19,13.0,0.0,Debit Card,Cancelled,33.9,Corporate
+EVS0763,2026-11-29,06:00,Hyderabad,Madhapur Charge Park,DC Fast,CCS2,Hatchback,30,28,70,3.31,34,17.5,57.93,Debit Card,Cancelled,29.6,Corporate
+EVS0764,2026-07-25,18:30,Bengaluru,Whitefield Charge Hub,DC Fast,CHAdeMO,SUV,63,31,82,0.0,81,19.5,0.0,Wallet,Cancelled,18.5,Individual
+EVS0765,2026-10-22,11:15,Chennai,OMR Fast Charge,AC Fast,Type 2,Sedan,45,36,83,21.47,190,13.0,279.11,Credit Card,Completed,25.7,Individual
+EVS0766,2026-04-14,09:15,Hyderabad,Gachibowli Point,DC Fast,CCS2,Hatchback,32,52,66,4.24,12,18.5,78.44,Credit Card,Completed,41.4,Individual
+EVS0767,2026-07-24,06:15,Chennai,T Nagar Station,AC Slow,CHAdeMO,Sedan,48,23,57,1.44,263,10.5,15.12,UPI,Cancelled,20.3,Individual
+EVS0768,2026-08-01,06:15,Mumbai,BKC Charge Hub,dc fast,CHAdeMO,Hatchback,32,34,51,5.81,16,18.5,107.48,Debit Card,Completed,29.9,Corporate
+EVS0769,2026-02-03,13:30,Hyderabad,Hitech City Hub,AC fast,CHAdeMO,Hatchback,30,56,92,10.37,85,12.0,124.44,UPI,Completed,34.3,Fleet
+EVS0770,2026-09-23,04:15,Pune,Baner Charge Station,AC Slow,CCS2,SUV,65,13,32,12.96,253,10.5,136.08,UPI,Completed,19.5,Individual
+EVS0771,03/04/2026,11:00,Delhi,Connaught Place Hub,DC Fast,Type 2,SUV,65,61,81,12.53,36,18.5,231.8,Wallet,Completed,23.1,Fleet
+EVS0772,2026-07-28,01:45,Delhi,Saket Station,AC Fast,CHAdeMO,SUV,65,11,22,6.77 kWh,48,14.0,94.78,Cash,Completed,22.2,Individual
+EVS0773,2026-08-14,04:00,Hyderabad,Gachibowli Point,AC Fast,CCS2,Sedan,43,61,75,1.36,46,14.0,19.04,Wallet,Cancelled,40.5,Fleet
+EVS0774,2026-03-15,07:00,Bengaluru,Electronic City Point,AC Fast,Type 2,SUV,63,69,100,0.0,150,13.0,0.0,upi,Failed,25.1,Corporate
+EVS0775,2026-10-23,08:15,Hyderabad,Gachibowli Point,AC Slow,CCS2,Sedan,45,31,83,5.5,446,11.5,63.25,Debit Card,Failed,34.5,Corporate
+EVS0776,24/03/2026,12:30,Delhi,Connaught Place Hub,AC Slow,CHAdeMO,Two-wheeler,2,33,54,0.37,7,9.5,3.52,Wallet,Completed,30.1,Fleet
+EVS0777,2026-09-21,10:30,Bengaluru,Whitefield Charge Hub,DC Fast,CCS2,Two-wheeler,7,35,74,2.74,5,19.5,53.43,Debit Card,Completed,38.2,Fleet
+EVS0778,2026-10-06,04:00,Mumbai,BKC Charge Hub,AC Fast,CCS2,Hatchback,32,74,100,7.43,63,13.0,96.59,UPI,Completed,21.0,Corporate
+EVS0779,2026-07-23,16:15,Chennai,OMR Fast Charge,AC Slow,CHAdeMO,SUV,65,65,100,0.0,506,9.5,0.0,Credit Card,Failed,37.4,Individual
+EVS0780,2026-07-11,05:00,Delhi,Saket Station,DC Fast,Type 2,SUV,65,75,100,0.0,36,18.5,0.0,Cash,Failed,23.7,Corporate
+EVS0781,2026-09-01,14:30,Bengaluru,Whitefield Charge Hub,DC Fast,CHAdeMO,Two-wheeler,4,43,56,0.06,5,19.5,1.17,Debit Card,Failed,18.0,Fleet
+EVS0782,2026-05-05,12:15,Delhi,Saket Station,DC Fast,CCS2,SUV,65,16,29,8.71,18,18.5,161.14,Wallet,Completed,32.8,Individual
+EVS0783,2026-05-22,10:00,Chennai,Guindy Charge Hub,AC Slow,Type 2,Sedan,45,25,60,14.25,241,10.5,149.62,Cash,Completed,25.8,Individual
+EVS0784,2026-05-20,01:45,Delhi,Dwarka Charge Point,DC Fast,Type 2,Two-wheeler,4,64,93,1.21,5,19.5,23.59,Wallet,Completed,28.6,Individual
+EVS0785,2026-08-10,13:00,Delhi,Saket Station,DC Fast,Type 2,Two-wheeler,4,36,79,0.39 kWh,5,18.5,7.21,Debit Card,Cancelled,39.1,Corporate
+EVS0786,2026-10-27,15:15,CHENNAI,Guindy Charge Hub,AC Fast,CCS2,SUV,68,40,72,0.0,184,12.0,0.0,Debit Card,Cancelled,20.6,Corporate
+EVS0787,2026-05-03,11:45,Pune,Koregaon Park Hub,DC Fast,CHAdeMO,Two-wheeler,7,13,61,3.03,7,17.5,53.02,UPI,Completed,26.7,Fleet
+EVS0788,2026-11-19,10:00,Pune,Koregaon Park Hub,DC Fast,CCS2,Hatchback,35,63,100,13.75,35,18.5,254.38,UPI,Completed,36.2,Fleet
+EVS0789,2026-03-24,06:30,Chennai,Guindy Charge Hub,DC Fast,CCS2,SUV,65,39,66,17.01,39,17.5,297.68,Debit Card,Completed,37.5,Individual
+EVS0790,2026-11-24,12:30,PUNE,Baner Charge Station,AC Slow,CCS2,SUV,65,37,67,20.39,450,9.5,193.71,Credit Card,Completed,36.9,Individual
+EVS0791,2026-01-09,03:15,Chennai,Guindy Charge Hub,DC Fast,CCS2,Two-wheeler,4,51,89,1.61,5,18.5,29.79,Cash,Completed,35.5,Corporate
+EVS0792,2026-06-24,17:30,Chennai,T Nagar Station,DC Fast,Type 2,Sedan,48,17,39,9.49,27,19.5,185.06,Wallet,Completed,20.6,Corporate
+EVS0793,2026-01-14,15:15,Chennai,Guindy Charge Hub,DC Fast,Type 2,Hatchback,32,36,74,12.71,32,18.5,235.14,Credit Card,Completed,39.9,Fleet
+EVS0794,2026-10-10,18:15,Delhi,Dwarka Charge Point,AC Slow,Type 2,Sedan,43,45,70,2.88,248,11.5,33.12,Cash,Cancelled,32.5,Corporate
+EVS0795,2026-02-09,22:15,Mumbai,Andheri Station,AC Fast,CHAdeMO,SUV,65,41,78,22.94,186,13.0,298.22,Credit Card,Completed,37.9,Corporate
+EVS0796,2026-08-27,08:00,Bengaluru,Indiranagar Station,AC Slow,CHAdeMO,Two-wheeler,4,21,69,0.0,36,10.5,0.0,Wallet,Failed,30.4,Fleet
+EVS0797,2026-02-03,23:30,Hyderabad,Madhapur Charge Park,AC Slow,CCS2,Hatchback,35,15,47,10.92 kWh,173,10.5,114.66,UPI,Completed,35.8,Fleet
+EVS0798,2026-07-28,04:30,Pune,Hinjewadi Point,DC Fast,CHAdeMO,Sedan,48,35,87,6.05,57,18.5,111.92,UPI,Failed,35.8,Fleet
+EVS0799,2026-04-03,00:45,Mumbai,Powai Fast Charge,AC Slow,Type 2,Hatchback,30,75,100,0.0,132,10.5,0.0,Debit Card,Failed,20.2,Fleet
+EVS0800,2026-07-01,05:45,Mumbai,Andheri Station,DC Fast,CCS2,Two-wheeler,7,56,100,3.0,6,18.5,55.5,UPI,Completed,22.6,Fleet
+EVS0062,2026-07-07,02:45,Delhi,Connaught Place Hub,AC Fast,CCS2,Hatchback,35,17,36,1.72,68,13.0,22.36,Cash,Cancelled,21.1,Fleet
+EVS0800,2026-07-01,05:45,Mumbai,Andheri Station,DC Fast,CCS2,Two-wheeler,7,56,100,3.0,6,18.5,55.5,UPI,Completed,22.6,Fleet
+EVS0748,2026-09-13,14:00,Chennai,Guindy Charge Hub,AC Slow,CHAdeMO,SUV,65,36,55,11.56,233,9.5,109.82,Credit Card,Completed,36.5,Fleet
+EVS0669,2026-06-10,02:45,Hyderabad,Hitech City Hub,AC Fast,CCS2,Two-wheeler,4,60,73,0.13,5,12.0,1.56,Debit Card,Failed,24.5,Fleet
+EVS0727,2026-07-07,01:30,Mumbai,Andheri Station,AC Fast,CCS2,Sedan,48,63,76,0.61,45,12.0,7.32,Debit Card,Cancelled,34.9,Individual
+EVS0111,2026-03-15,06:45,Chennai,Guindy Charge Hub,DC Fast,Type 2,Hatchback,32,20,55,10.69,27,18.5,197.76,UPI,Completed,19.0,Corporate
+EVS0390,2026-02-15,00:45,Hyderabad,Madhapur Charge Park,AC Slow,CCS2,Sedan,45,68,100,1.55,344,9.5,14.72,Wallet,Failed,22.4,Fleet
+EVS0465,2026-06-16,02:45,Pune,Koregaon Park Hub,AC Fast,Type 2,Sedan,45,72,100,12.25 kWh,114,14.0,171.5,Wallet,Completed,26.5,Individual
