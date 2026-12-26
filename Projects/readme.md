@@ -18,4 +18,21 @@ A collection of end-to-end data cleaning, exploratory data analysis (EDA), and d
 * **Objective:** Clean and analyze EV charging session data (808 raw records → 784 cleaned records) to uncover city-wise demand, station revenue, charger performance, and customer behavior.
 * **Key Tasks:** Data cleaning, standardizing categories, handling invalid values, feature engineering, NumPy statistical operations, Pandas aggregations, and 11 Matplotlib/Seaborn visualizations.
 * **Tools Used:** Python, NumPy, Pandas, Matplotlib, Seaborn
-* **Files:** [`EV_Charging_Project.ipynb`](./EV-Charging-Analytics/EV
+* **Files:** [`EV_Charging_Project.ipynb`](./EV-Charging-Analytics/EV_Charging_Project.ipynb) | [`README.md`](./EV-Charging-Analytics/README.md)
+
+---
+
+## Folder Structure
+
+```text
+Projects/
+├── README.md
+├── Spotify-Dataset/
+│   ├── README.md
+│   ├── Spotify_Music_Dataset_Analysis.ipynb
+│   └── dataset.csv
+└── EV-Charging-Analytics/
+    ├── README.md
+    ├── EV_Charging_Project.ipynb
+    ├── EV_Charging_Sessions_Raw_Dataset.csv
+    └── EV_Charging_Sessions_Cleaned.csv
